@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-03 17:23:23",
-  "tradingDate": "2026-12-03",
-  "tradingDateFormatted": "2026/12/03",
-  "totalScanned": 1967,
-  "top30CutoffTurnover": 6.69,
+  "updatedAt": "2026-12-04 09:58:15",
+  "tradingDate": "2026-12-04",
+  "tradingDateFormatted": "2026/12/04",
+  "totalScanned": 1966,
+  "top30CutoffTurnover": 5.4,
   "strictPassCount": 2,
   "trackedCount": 11,
   "stocksData": [
     {
-      "id": "2471",
-      "name": "資通",
+      "id": "2468",
+      "name": "華經",
       "market": "上市",
       "strictPass": true,
       "statusLabel": "嚴格4項全過 (全市場週轉#1)",
       "industry": "資訊服務業",
-      "theme": "資訊服務業強勢股｜最新單月營收年增 +5.3%",
-      "openPrice": 75.5,
-      "highPrice": 82.2,
-      "lowPrice": 73.0,
-      "price": 82.2,
-      "prevClose": 74.8,
-      "change": 7.4,
-      "changePercent": 9.89,
-      "volume": 26492,
-      "prevVolume": 26442,
-      "turnoverRate": 56.06,
+      "theme": "資訊服務業強勢股｜最新單月營收年增 +20.0%",
+      "openPrice": 80.4,
+      "highPrice": 83.2,
+      "lowPrice": 80.2,
+      "price": 83.2,
+      "prevClose": 75.7,
+      "change": 7.5,
+      "changePercent": 9.91,
+      "volume": 43641,
+      "prevVolume": 43494,
+      "turnoverRate": 62.38,
       "turnoverRank": 1,
-      "marketTurnoverRank": "全市場週轉率第 1 名 (56.06%)",
+      "marketTurnoverRank": "全市場週轉率第 1 名 (62.38%)",
       "isAth": true,
-      "athPrice": 82.2,
-      "athNote": "✅ 嚴格 4 項全過！收盤 82.2 元突破歷史前高 (78.2 元)，前日量 26,442 張、當日量 26,492 張",
-      "sepRevYoY": 5.31,
+      "athPrice": 83.2,
+      "athNote": "✅ 嚴格 4 項全過！收盤 83.2 元突破歷史前高 (81.6 元)，前日量 43,494 張、當日量 43,641 張",
+      "sepRevYoY": 20.0,
       "scores": {
         "momentum": 98,
         "turnover": 99,
@@ -38,424 +38,10 @@
         "volume": 95,
         "fundamental": 84
       },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】資通（2471）隸屬資訊服務業，最新單月營收年增率為 +5.31%（所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-03 成交量達 26,492 張（前一交易日 26,442 張），全市場週轉率高達 56.06% 位居全市場第 1 名。",
+      "themeDesc": "【公開資訊觀測站＆實盤查核】華經（2468）隸屬資訊服務業，最新單月營收年增率為 +20.00%（所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-04 成交量達 43,641 張（前一交易日 43,494 張），全市場週轉率高達 62.38% 位居全市場第 1 名。",
       "catalystPoints": [
-        "2026-12-03 收盤 82.20 元（▲+9.89%），10年歷史最高收盤基準為 82.20 元。",
-        "當日成交量 26,492 張、前一交易日成交量 26,442 張，週轉率 56.06%（全市場第 1 名）。",
-        "最新公布單月營收年增率 +5.31%，所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦。"
-      ],
-      "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2471&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/2471",
-        "wantgoo": "https://www.wantgoo.com/stock/2471/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid2471.html"
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "open": 49.15,
-          "high": 55.9,
-          "low": 49.15,
-          "close": 51.4,
-          "volume": 6270
-        },
-        {
-          "date": "2026-11-09",
-          "open": 52.0,
-          "high": 54.7,
-          "low": 51.1,
-          "close": 52.1,
-          "volume": 2588
-        },
-        {
-          "date": "2026-11-10",
-          "open": 52.9,
-          "high": 57.0,
-          "low": 52.6,
-          "close": 54.4,
-          "volume": 3020
-        },
-        {
-          "date": "2026-11-11",
-          "open": 55.8,
-          "high": 59.8,
-          "low": 54.4,
-          "close": 59.8,
-          "volume": 4349
-        },
-        {
-          "date": "2026-11-12",
-          "open": 62.8,
-          "high": 65.7,
-          "low": 59.6,
-          "close": 64.7,
-          "volume": 15188
-        },
-        {
-          "date": "2026-11-13",
-          "open": 65.7,
-          "high": 71.1,
-          "low": 64.7,
-          "close": 71.1,
-          "volume": 22719
-        },
-        {
-          "date": "2026-11-16",
-          "open": 73.1,
-          "high": 78.2,
-          "low": 72.5,
-          "close": 78.2,
-          "volume": 13176
-        },
-        {
-          "date": "2026-11-17",
-          "open": 70.4,
-          "high": 70.4,
-          "low": 70.4,
-          "close": 70.4,
-          "volume": 2266
-        },
-        {
-          "date": "2026-11-18",
-          "open": 64.0,
-          "high": 66.0,
-          "low": 63.4,
-          "close": 63.4,
-          "volume": 4095
-        },
-        {
-          "date": "2026-11-19",
-          "open": 60.6,
-          "high": 62.8,
-          "low": 57.1,
-          "close": 57.1,
-          "volume": 13863
-        },
-        {
-          "date": "2026-11-20",
-          "open": 57.1,
-          "high": 62.8,
-          "low": 53.7,
-          "close": 62.8,
-          "volume": 23051
-        },
-        {
-          "date": "2026-11-23",
-          "open": 62.1,
-          "high": 66.0,
-          "low": 58.5,
-          "close": 59.2,
-          "volume": 20744
-        },
-        {
-          "date": "2026-11-24",
-          "open": 64.3,
-          "high": 65.0,
-          "low": 60.2,
-          "close": 60.6,
-          "volume": 16465
-        },
-        {
-          "date": "2026-11-25",
-          "open": 60.6,
-          "high": 66.6,
-          "low": 60.1,
-          "close": 66.6,
-          "volume": 27996
-        },
-        {
-          "date": "2026-11-26",
-          "open": 65.3,
-          "high": 67.6,
-          "low": 63.2,
-          "close": 66.1,
-          "volume": 21415
-        },
-        {
-          "date": "2026-11-27",
-          "open": 66.1,
-          "high": 68.4,
-          "low": 61.6,
-          "close": 64.0,
-          "volume": 10253
-        },
-        {
-          "date": "2026-11-30",
-          "open": 64.5,
-          "high": 68.0,
-          "low": 64.5,
-          "close": 65.9,
-          "volume": 14423
-        },
-        {
-          "date": "2026-12-01",
-          "open": 67.0,
-          "high": 72.4,
-          "low": 66.8,
-          "close": 72.4,
-          "volume": 12781
-        },
-        {
-          "date": "2026-12-02",
-          "open": 75.5,
-          "high": 76.4,
-          "low": 70.9,
-          "close": 74.8,
-          "volume": 26442
-        },
-        {
-          "date": "2026-12-03",
-          "open": 75.5,
-          "high": 82.2,
-          "low": 73.0,
-          "close": 82.2,
-          "volume": 18508,
-          "isAth": true
-        }
-      ]
-    },
-    {
-      "id": "2355",
-      "name": "敬鵬",
-      "market": "上市",
-      "strictPass": true,
-      "statusLabel": "嚴格4項全過 (全市場週轉#3)",
-      "industry": "電子零組件業",
-      "theme": "電子零組件業強勢股｜最新單月營收年增 +33.0%",
-      "openPrice": 71.1,
-      "highPrice": 76.7,
-      "lowPrice": 68.0,
-      "price": 76.7,
-      "prevClose": 69.8,
-      "change": 6.9,
-      "changePercent": 9.89,
-      "volume": 171919,
-      "prevVolume": 171414,
-      "turnoverRate": 43.25,
-      "turnoverRank": 3,
-      "marketTurnoverRank": "全市場週轉率第 3 名 (43.25%)",
-      "isAth": true,
-      "athPrice": 76.7,
-      "athNote": "✅ 嚴格 4 項全過！收盤 76.7 元突破歷史前高 (71.6 元)，前日量 171,414 張、當日量 171,919 張",
-      "sepRevYoY": 33.02,
-      "scores": {
-        "momentum": 98,
-        "turnover": 97,
-        "trend": 95,
-        "volume": 95,
-        "fundamental": 94
-      },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】敬鵬（2355）隸屬電子零組件業，最新單月營收年增率為 +33.02%（所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-03 成交量達 171,919 張（前一交易日 171,414 張），全市場週轉率高達 43.25% 位居全市場第 3 名。",
-      "catalystPoints": [
-        "2026-12-03 收盤 76.70 元（▲+9.89%），10年歷史最高收盤基準為 76.70 元。",
-        "當日成交量 171,919 張、前一交易日成交量 171,414 張，週轉率 43.25%（全市場第 3 名）。",
-        "最新公布單月營收年增率 +33.02%，所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦。"
-      ],
-      "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2355&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/2355",
-        "wantgoo": "https://www.wantgoo.com/stock/2355/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid2355.html"
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "open": 43.4,
-          "high": 48.4,
-          "low": 43.35,
-          "close": 47.25,
-          "volume": 14124
-        },
-        {
-          "date": "2026-11-09",
-          "open": 48.4,
-          "high": 51.9,
-          "low": 48.0,
-          "close": 50.2,
-          "volume": 8149
-        },
-        {
-          "date": "2026-11-10",
-          "open": 51.0,
-          "high": 54.4,
-          "low": 51.0,
-          "close": 52.5,
-          "volume": 14269
-        },
-        {
-          "date": "2026-11-11",
-          "open": 52.7,
-          "high": 55.5,
-          "low": 51.2,
-          "close": 55.2,
-          "volume": 20725
-        },
-        {
-          "date": "2026-11-12",
-          "open": 60.7,
-          "high": 60.7,
-          "low": 58.7,
-          "close": 60.7,
-          "volume": 38711
-        },
-        {
-          "date": "2026-11-13",
-          "open": 61.0,
-          "high": 66.7,
-          "low": 60.0,
-          "close": 65.9,
-          "volume": 103437
-        },
-        {
-          "date": "2026-11-16",
-          "open": 65.9,
-          "high": 66.4,
-          "low": 60.1,
-          "close": 60.3,
-          "volume": 58331
-        },
-        {
-          "date": "2026-11-17",
-          "open": 58.8,
-          "high": 60.2,
-          "low": 55.7,
-          "close": 56.5,
-          "volume": 39507
-        },
-        {
-          "date": "2026-11-18",
-          "open": 58.3,
-          "high": 60.6,
-          "low": 53.1,
-          "close": 58.6,
-          "volume": 60217
-        },
-        {
-          "date": "2026-11-19",
-          "open": 55.3,
-          "high": 58.6,
-          "low": 52.8,
-          "close": 53.3,
-          "volume": 45633
-        },
-        {
-          "date": "2026-11-20",
-          "open": 50.0,
-          "high": 52.1,
-          "low": 48.3,
-          "close": 48.75,
-          "volume": 26192
-        },
-        {
-          "date": "2026-11-23",
-          "open": 50.6,
-          "high": 53.6,
-          "low": 50.1,
-          "close": 53.6,
-          "volume": 29945
-        },
-        {
-          "date": "2026-11-24",
-          "open": 58.9,
-          "high": 58.9,
-          "low": 58.9,
-          "close": 58.9,
-          "volume": 1965
-        },
-        {
-          "date": "2026-11-25",
-          "open": 57.6,
-          "high": 60.2,
-          "low": 53.1,
-          "close": 54.8,
-          "volume": 44895
-        },
-        {
-          "date": "2026-11-26",
-          "open": 57.3,
-          "high": 60.2,
-          "low": 57.3,
-          "close": 60.2,
-          "volume": 35748
-        },
-        {
-          "date": "2026-11-27",
-          "open": 61.0,
-          "high": 62.3,
-          "low": 57.8,
-          "close": 59.2,
-          "volume": 61776
-        },
-        {
-          "date": "2026-11-30",
-          "open": 61.9,
-          "high": 65.1,
-          "low": 61.6,
-          "close": 65.1,
-          "volume": 49786
-        },
-        {
-          "date": "2026-12-01",
-          "open": 68.0,
-          "high": 71.6,
-          "low": 66.8,
-          "close": 71.6,
-          "volume": 56712
-        },
-        {
-          "date": "2026-12-02",
-          "open": 74.2,
-          "high": 75.7,
-          "low": 67.1,
-          "close": 69.8,
-          "volume": 171414
-        },
-        {
-          "date": "2026-12-03",
-          "open": 71.1,
-          "high": 76.7,
-          "low": 68.0,
-          "close": 76.7,
-          "volume": 84183,
-          "isAth": true
-        }
-      ]
-    },
-    {
-      "id": "2468",
-      "name": "華經",
-      "market": "上市",
-      "strictPass": false,
-      "statusLabel": "前30週轉熱門觀察 (週轉#2)",
-      "industry": "資訊服務業",
-      "theme": "資訊服務業強勢股｜最新單月營收年增 +20.0%",
-      "openPrice": 71.6,
-      "highPrice": 75.7,
-      "lowPrice": 68.9,
-      "price": 75.7,
-      "prevClose": 68.9,
-      "change": 6.8,
-      "changePercent": 9.87,
-      "volume": 32580,
-      "prevVolume": 32485,
-      "turnoverRate": 46.57,
-      "turnoverRank": 2,
-      "marketTurnoverRank": "全市場週轉率第 2 名 (46.57%)",
-      "isAth": false,
-      "athPrice": 81.6,
-      "athNote": "❌ 淘汰：收盤 75.7 元未突破歷史最高收盤價 (81.6 元)",
-      "sepRevYoY": 20.0,
-      "scores": {
-        "momentum": 82,
-        "turnover": 98,
-        "trend": 85,
-        "volume": 95,
-        "fundamental": 84
-      },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】華經（2468）隸屬資訊服務業，最新單月營收年增率為 +20.00%（所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-03 成交量達 32,580 張（前一交易日 32,485 張），全市場週轉率高達 46.57% 位居全市場第 2 名。",
-      "catalystPoints": [
-        "2026-12-03 收盤 75.70 元（▲+9.87%），10年歷史最高收盤基準為 81.60 元。",
-        "當日成交量 32,580 張、前一交易日成交量 32,485 張，週轉率 46.57%（全市場第 2 名）。",
+        "2026-12-04 收盤 83.20 元（▲+9.91%），10年歷史最高收盤基準為 83.20 元。",
+        "當日成交量 43,641 張、前一交易日成交量 43,494 張，週轉率 62.38%（全市場第 1 名）。",
         "最新公布單月營收年增率 +20.00%，所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦。"
       ],
       "links": {
@@ -465,14 +51,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid2468.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 53.1,
-          "high": 64.6,
-          "low": 53.1,
-          "close": 60.2,
-          "volume": 43613
-        },
         {
           "date": "2026-11-09",
           "open": 62.0,
@@ -623,214 +201,429 @@
           "high": 75.7,
           "low": 68.9,
           "close": 75.7,
-          "volume": 43601,
-          "isAth": false
+          "volume": 43494
+        },
+        {
+          "date": "2026-12-04",
+          "open": 80.4,
+          "high": 83.2,
+          "low": 80.2,
+          "close": 83.2,
+          "volume": 12271,
+          "isAth": true
         }
       ]
     },
     {
-      "id": "4916",
-      "name": "事欣科",
+      "id": "2471",
+      "name": "資通",
       "market": "上市",
-      "strictPass": false,
-      "statusLabel": "前30週轉熱門觀察 (週轉#4)",
-      "industry": "電腦及週邊設備業",
-      "theme": "電腦及週邊設備業強勢股｜最新單月營收年增 +112.4%",
-      "openPrice": 112.0,
-      "highPrice": 115.0,
-      "lowPrice": 105.5,
-      "price": 112.5,
-      "prevClose": 109.0,
-      "change": 3.5,
-      "changePercent": 3.21,
-      "volume": 33148,
-      "prevVolume": 32963,
-      "turnoverRate": 26.72,
-      "turnoverRank": 4,
-      "marketTurnoverRank": "全市場週轉率第 4 名 (26.72%)",
-      "isAth": false,
-      "athPrice": 124.5,
-      "athNote": "❌ 淘汰：收盤 112.5 元未突破歷史最高收盤價 (124.5 元)",
-      "sepRevYoY": 112.43,
+      "strictPass": true,
+      "statusLabel": "嚴格4項全過 (全市場週轉#2)",
+      "industry": "資訊服務業",
+      "theme": "資訊服務業強勢股｜最新單月營收年增 +5.3%",
+      "openPrice": 87.0,
+      "highPrice": 90.4,
+      "lowPrice": 86.4,
+      "price": 90.4,
+      "prevClose": 82.2,
+      "change": 8.2,
+      "changePercent": 9.98,
+      "volume": 18521,
+      "prevVolume": 18459,
+      "turnoverRate": 39.2,
+      "turnoverRank": 2,
+      "marketTurnoverRank": "全市場週轉率第 2 名 (39.2%)",
+      "isAth": true,
+      "athPrice": 90.4,
+      "athNote": "✅ 嚴格 4 項全過！收盤 90.4 元突破歷史前高 (82.2 元)，前日量 18,459 張、當日量 18,521 張",
+      "sepRevYoY": 5.31,
       "scores": {
-        "momentum": 82,
-        "turnover": 96,
-        "trend": 95,
+        "momentum": 98,
+        "turnover": 98,
+        "trend": 85,
         "volume": 95,
-        "fundamental": 94
+        "fundamental": 84
       },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】事欣科（4916）隸屬電腦及週邊設備業，最新單月營收年增率為 +112.43%（受惠於國防、航太及通訊客戶需求強勁，低軌道衛星產品持續拉貨，本月營收變動達50%以上。）。於 2026-12-03 成交量達 33,148 張（前一交易日 32,963 張），全市場週轉率高達 26.72% 位居全市場第 4 名。",
+      "themeDesc": "【公開資訊觀測站＆實盤查核】資通（2471）隸屬資訊服務業，最新單月營收年增率為 +5.31%（所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-04 成交量達 18,521 張（前一交易日 18,459 張），全市場週轉率高達 39.2% 位居全市場第 2 名。",
       "catalystPoints": [
-        "2026-12-03 收盤 112.50 元（▲+3.21%），10年歷史最高收盤基準為 124.50 元。",
-        "當日成交量 33,148 張、前一交易日成交量 32,963 張，週轉率 26.72%（全市場第 4 名）。",
-        "最新公布單月營收年增率 +112.43%，受惠於國防、航太及通訊客戶需求強勁，低軌道衛星產品持續拉貨，本月營收變動達50%以上。。"
+        "2026-12-04 收盤 90.40 元（▲+9.98%），10年歷史最高收盤基準為 90.40 元。",
+        "當日成交量 18,521 張、前一交易日成交量 18,459 張，週轉率 39.2%（全市場第 2 名）。",
+        "最新公布單月營收年增率 +5.31%，所屬資訊服務業，受惠市場主流趨勢與高週轉資金聚焦。"
       ],
       "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=4916&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/4916",
-        "wantgoo": "https://www.wantgoo.com/stock/4916/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid4916.html"
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2471&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/2471",
+        "wantgoo": "https://www.wantgoo.com/stock/2471/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid2471.html"
       },
       "history": [
         {
-          "date": "2026-11-06",
-          "open": 80.3,
-          "high": 84.4,
-          "low": 80.3,
-          "close": 83.0,
-          "volume": 3269
-        },
-        {
           "date": "2026-11-09",
-          "open": 85.3,
-          "high": 91.3,
-          "low": 85.3,
-          "close": 91.3,
-          "volume": 1254
+          "open": 52.0,
+          "high": 54.7,
+          "low": 51.1,
+          "close": 52.1,
+          "volume": 2588
         },
         {
           "date": "2026-11-10",
-          "open": 98.0,
-          "high": 99.9,
-          "low": 94.6,
-          "close": 97.5,
-          "volume": 3429
+          "open": 52.9,
+          "high": 57.0,
+          "low": 52.6,
+          "close": 54.4,
+          "volume": 3020
         },
         {
           "date": "2026-11-11",
-          "open": 98.4,
-          "high": 103.5,
-          "low": 97.4,
-          "close": 103.5,
-          "volume": 4086
+          "open": 55.8,
+          "high": 59.8,
+          "low": 54.4,
+          "close": 59.8,
+          "volume": 4349
         },
         {
           "date": "2026-11-12",
-          "open": 103.5,
-          "high": 109.5,
-          "low": 102.0,
-          "close": 102.5,
-          "volume": 12127
+          "open": 62.8,
+          "high": 65.7,
+          "low": 59.6,
+          "close": 64.7,
+          "volume": 15188
         },
         {
           "date": "2026-11-13",
-          "open": 107.0,
-          "high": 112.5,
-          "low": 105.0,
-          "close": 112.5,
-          "volume": 22819
+          "open": 65.7,
+          "high": 71.1,
+          "low": 64.7,
+          "close": 71.1,
+          "volume": 22719
         },
         {
           "date": "2026-11-16",
-          "open": 117.0,
-          "high": 121.0,
-          "low": 103.5,
-          "close": 104.5,
-          "volume": 29430
+          "open": 73.1,
+          "high": 78.2,
+          "low": 72.5,
+          "close": 78.2,
+          "volume": 13176
         },
         {
           "date": "2026-11-17",
-          "open": 102.0,
-          "high": 107.5,
-          "low": 96.7,
-          "close": 101.0,
-          "volume": 18611
+          "open": 70.4,
+          "high": 70.4,
+          "low": 70.4,
+          "close": 70.4,
+          "volume": 2266
         },
         {
           "date": "2026-11-18",
-          "open": 104.0,
-          "high": 111.0,
-          "low": 100.5,
-          "close": 111.0,
-          "volume": 29525
+          "open": 64.0,
+          "high": 66.0,
+          "low": 63.4,
+          "close": 63.4,
+          "volume": 4095
         },
         {
           "date": "2026-11-19",
-          "open": 110.0,
-          "high": 110.0,
-          "low": 99.9,
-          "close": 99.9,
-          "volume": 12349
+          "open": 60.6,
+          "high": 62.8,
+          "low": 57.1,
+          "close": 57.1,
+          "volume": 13863
         },
         {
           "date": "2026-11-20",
-          "open": 90.0,
-          "high": 91.6,
-          "low": 90.0,
-          "close": 90.0,
-          "volume": 4523
+          "open": 57.1,
+          "high": 62.8,
+          "low": 53.7,
+          "close": 62.8,
+          "volume": 23051
         },
         {
           "date": "2026-11-23",
-          "open": 82.7,
-          "high": 88.9,
-          "low": 81.0,
-          "close": 82.8,
-          "volume": 15927
+          "open": 62.1,
+          "high": 66.0,
+          "low": 58.5,
+          "close": 59.2,
+          "volume": 20744
         },
         {
           "date": "2026-11-24",
-          "open": 90.4,
-          "high": 91.0,
-          "low": 89.5,
-          "close": 90.9,
-          "volume": 13082
+          "open": 64.3,
+          "high": 65.0,
+          "low": 60.2,
+          "close": 60.6,
+          "volume": 16465
         },
         {
           "date": "2026-11-25",
-          "open": 83.4,
-          "high": 94.1,
-          "low": 81.9,
-          "close": 82.7,
-          "volume": 11583
+          "open": 60.6,
+          "high": 66.6,
+          "low": 60.1,
+          "close": 66.6,
+          "volume": 27996
         },
         {
           "date": "2026-11-26",
-          "open": 88.0,
-          "high": 90.9,
-          "low": 87.9,
-          "close": 90.9,
-          "volume": 7413
+          "open": 65.3,
+          "high": 67.6,
+          "low": 63.2,
+          "close": 66.1,
+          "volume": 21415
         },
         {
           "date": "2026-11-27",
-          "open": 97.7,
-          "high": 99.9,
-          "low": 96.7,
-          "close": 99.9,
-          "volume": 9707
+          "open": 66.1,
+          "high": 68.4,
+          "low": 61.6,
+          "close": 64.0,
+          "volume": 10253
         },
         {
           "date": "2026-11-30",
-          "open": 99.9,
-          "high": 109.5,
-          "low": 99.8,
-          "close": 109.5,
-          "volume": 38530
+          "open": 64.5,
+          "high": 68.0,
+          "low": 64.5,
+          "close": 65.9,
+          "volume": 14423
         },
         {
           "date": "2026-12-01",
-          "open": 114.0,
-          "high": 120.0,
-          "low": 111.5,
-          "close": 116.5,
-          "volume": 42201
+          "open": 67.0,
+          "high": 72.4,
+          "low": 66.8,
+          "close": 72.4,
+          "volume": 12781
         },
         {
           "date": "2026-12-02",
-          "open": 123.5,
-          "high": 124.0,
-          "low": 107.5,
-          "close": 109.0,
-          "volume": 32963
+          "open": 75.5,
+          "high": 76.4,
+          "low": 70.9,
+          "close": 74.8,
+          "volume": 26442
         },
         {
           "date": "2026-12-03",
-          "open": 112.0,
-          "high": 115.0,
-          "low": 105.5,
-          "close": 112.5,
-          "volume": 28437,
+          "open": 75.5,
+          "high": 82.2,
+          "low": 73.0,
+          "close": 82.2,
+          "volume": 18459
+        },
+        {
+          "date": "2026-12-04",
+          "open": 87.0,
+          "high": 90.4,
+          "low": 86.4,
+          "close": 90.4,
+          "volume": 4441,
+          "isAth": true
+        }
+      ]
+    },
+    {
+      "id": "3605",
+      "name": "宏致",
+      "market": "上市",
+      "strictPass": false,
+      "statusLabel": "前30週轉熱門觀察 (週轉#6)",
+      "industry": "電子零組件業",
+      "theme": "電子零組件業強勢股｜最新單月營收年增 +19.0%",
+      "openPrice": 126.0,
+      "highPrice": 133.0,
+      "lowPrice": 122.5,
+      "price": 128.0,
+      "prevClose": 125.5,
+      "change": 2.5,
+      "changePercent": 1.99,
+      "volume": 26637,
+      "prevVolume": 26533,
+      "turnoverRate": 15.2,
+      "turnoverRank": 6,
+      "marketTurnoverRank": "全市場週轉率第 6 名 (15.2%)",
+      "isAth": false,
+      "athPrice": 187.0,
+      "athNote": "❌ 淘汰：收盤 128.0 元未突破歷史最高收盤價 (187.0 元)",
+      "sepRevYoY": 19.04,
+      "scores": {
+        "momentum": 82,
+        "turnover": 94,
+        "trend": 85,
+        "volume": 95,
+        "fundamental": 84
+      },
+      "themeDesc": "【公開資訊觀測站＆實盤查核】宏致（3605）隸屬電子零組件業，最新單月營收年增率為 +19.04%（所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-04 成交量達 26,637 張（前一交易日 26,533 張），全市場週轉率高達 15.2% 位居全市場第 6 名。",
+      "catalystPoints": [
+        "2026-12-04 收盤 128.00 元（▲+1.99%），10年歷史最高收盤基準為 187.00 元。",
+        "當日成交量 26,637 張、前一交易日成交量 26,533 張，週轉率 15.2%（全市場第 6 名）。",
+        "最新公布單月營收年增率 +19.04%，所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦。"
+      ],
+      "links": {
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=3605&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/3605",
+        "wantgoo": "https://www.wantgoo.com/stock/3605/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid3605.html"
+      },
+      "history": [
+        {
+          "date": "2026-11-09",
+          "open": 125.0,
+          "high": 128.5,
+          "low": 117.0,
+          "close": 117.5,
+          "volume": 23717
+        },
+        {
+          "date": "2026-11-10",
+          "open": 122.5,
+          "high": 129.0,
+          "low": 119.5,
+          "close": 129.0,
+          "volume": 15952
+        },
+        {
+          "date": "2026-11-11",
+          "open": 133.0,
+          "high": 141.5,
+          "low": 130.5,
+          "close": 136.5,
+          "volume": 17831
+        },
+        {
+          "date": "2026-11-12",
+          "open": 136.5,
+          "high": 138.5,
+          "low": 126.0,
+          "close": 128.0,
+          "volume": 11821
+        },
+        {
+          "date": "2026-11-13",
+          "open": 131.0,
+          "high": 139.5,
+          "low": 126.0,
+          "close": 127.5,
+          "volume": 10165
+        },
+        {
+          "date": "2026-11-16",
+          "open": 125.0,
+          "high": 126.0,
+          "low": 115.0,
+          "close": 115.0,
+          "volume": 5196
+        },
+        {
+          "date": "2026-11-17",
+          "open": 106.0,
+          "high": 109.5,
+          "low": 103.5,
+          "close": 103.5,
+          "volume": 7076
+        },
+        {
+          "date": "2026-11-18",
+          "open": 99.5,
+          "high": 106.0,
+          "low": 96.4,
+          "close": 102.5,
+          "volume": 11067
+        },
+        {
+          "date": "2026-11-19",
+          "open": 101.5,
+          "high": 102.0,
+          "low": 92.3,
+          "close": 92.9,
+          "volume": 8282
+        },
+        {
+          "date": "2026-11-20",
+          "open": 86.9,
+          "high": 88.0,
+          "low": 83.7,
+          "close": 83.7,
+          "volume": 2106
+        },
+        {
+          "date": "2026-11-23",
+          "open": 81.0,
+          "high": 88.5,
+          "low": 77.8,
+          "close": 87.0,
+          "volume": 6027
+        },
+        {
+          "date": "2026-11-24",
+          "open": 95.7,
+          "high": 95.7,
+          "low": 95.7,
+          "close": 95.7,
+          "volume": 286
+        },
+        {
+          "date": "2026-11-25",
+          "open": 93.8,
+          "high": 96.3,
+          "low": 86.2,
+          "close": 86.2,
+          "volume": 3351
+        },
+        {
+          "date": "2026-11-26",
+          "open": 89.6,
+          "high": 93.7,
+          "low": 89.6,
+          "close": 92.7,
+          "volume": 2871
+        },
+        {
+          "date": "2026-11-27",
+          "open": 93.0,
+          "high": 94.4,
+          "low": 89.3,
+          "close": 89.9,
+          "volume": 2834
+        },
+        {
+          "date": "2026-11-30",
+          "open": 93.4,
+          "high": 95.9,
+          "low": 91.9,
+          "close": 95.4,
+          "volume": 3411
+        },
+        {
+          "date": "2026-12-01",
+          "open": 104.5,
+          "high": 104.5,
+          "low": 104.5,
+          "close": 104.5,
+          "volume": 1047
+        },
+        {
+          "date": "2026-12-02",
+          "open": 114.5,
+          "high": 114.5,
+          "low": 114.5,
+          "close": 114.5,
+          "volume": 1586
+        },
+        {
+          "date": "2026-12-03",
+          "open": 114.5,
+          "high": 125.5,
+          "low": 110.5,
+          "close": 125.5,
+          "volume": 26533
+        },
+        {
+          "date": "2026-12-04",
+          "open": 126.0,
+          "high": 133.0,
+          "low": 122.5,
+          "close": 128.0,
+          "volume": 12517,
           "isAth": false
         }
       ]
@@ -840,36 +633,36 @@
       "name": "騰輝電子-KY",
       "market": "上市",
       "strictPass": false,
-      "statusLabel": "前30週轉熱門觀察 (週轉#5)",
+      "statusLabel": "前30週轉熱門觀察 (週轉#10)",
       "industry": "電子零組件業",
       "theme": "電子零組件業強勢股｜最新單月營收年增 +224.4%",
-      "openPrice": 425.5,
-      "highPrice": 460.0,
-      "lowPrice": 425.5,
-      "price": 452.5,
-      "prevClose": 423.0,
-      "change": 29.5,
-      "changePercent": 6.97,
-      "volume": 14932,
-      "prevVolume": 14692,
-      "turnoverRate": 18.14,
-      "turnoverRank": 5,
-      "marketTurnoverRank": "全市場週轉率第 5 名 (18.14%)",
+      "openPrice": 484.0,
+      "highPrice": 491.5,
+      "lowPrice": 458.0,
+      "price": 463.5,
+      "prevClose": 452.5,
+      "change": 11.0,
+      "changePercent": 2.43,
+      "volume": 11103,
+      "prevVolume": 10899,
+      "turnoverRate": 13.49,
+      "turnoverRank": 10,
+      "marketTurnoverRank": "全市場週轉率第 10 名 (13.49%)",
       "isAth": false,
       "athPrice": 627.0,
-      "athNote": "❌ 淘汰：收盤 452.5 元未突破歷史最高收盤價 (627.0 元)",
+      "athNote": "❌ 淘汰：收盤 463.5 元未突破歷史最高收盤價 (627.0 元)",
       "sepRevYoY": 224.36,
       "scores": {
         "momentum": 82,
-        "turnover": 95,
+        "turnover": 90,
         "trend": 95,
         "volume": 95,
         "fundamental": 94
       },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】騰輝電子-KY（6672）隸屬電子零組件業，最新單月營收年增率為 +224.36%（產品組合優化及漲價效應）。於 2026-12-03 成交量達 14,932 張（前一交易日 14,692 張），全市場週轉率高達 18.14% 位居全市場第 5 名。",
+      "themeDesc": "【公開資訊觀測站＆實盤查核】騰輝電子-KY（6672）隸屬電子零組件業，最新單月營收年增率為 +224.36%（產品組合優化及漲價效應）。於 2026-12-04 成交量達 11,103 張（前一交易日 10,899 張），全市場週轉率高達 13.49% 位居全市場第 10 名。",
       "catalystPoints": [
-        "2026-12-03 收盤 452.50 元（▲+6.97%），10年歷史最高收盤基準為 627.00 元。",
-        "當日成交量 14,932 張、前一交易日成交量 14,692 張，週轉率 18.14%（全市場第 5 名）。",
+        "2026-12-04 收盤 463.50 元（▲+2.43%），10年歷史最高收盤基準為 627.00 元。",
+        "當日成交量 11,103 張、前一交易日成交量 10,899 張，週轉率 13.49%（全市場第 10 名）。",
         "最新公布單月營收年增率 +224.36%，產品組合優化及漲價效應。"
       ],
       "links": {
@@ -879,14 +672,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid6672.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 429.0,
-          "high": 477.5,
-          "low": 429.0,
-          "close": 463.0,
-          "volume": 9244
-        },
         {
           "date": "2026-11-09",
           "open": 473.0,
@@ -1037,628 +822,222 @@
           "high": 460.0,
           "low": 425.5,
           "close": 452.5,
-          "volume": 11037,
+          "volume": 10899
+        },
+        {
+          "date": "2026-12-04",
+          "open": 484.0,
+          "high": 491.5,
+          "low": 458.0,
+          "close": 463.5,
+          "volume": 6196,
           "isAth": false
         }
       ]
     },
     {
-      "id": "2413",
-      "name": "環科",
+      "id": "2464",
+      "name": "盟立",
       "market": "上市",
       "strictPass": false,
-      "statusLabel": "前30週轉熱門觀察 (週轉#6)",
-      "industry": "電子零組件業",
-      "theme": "電子零組件業強勢股｜最新單月營收年增 +19.7%",
-      "openPrice": 59.0,
-      "highPrice": 61.4,
-      "lowPrice": 57.1,
-      "price": 60.4,
-      "prevClose": 58.6,
-      "change": 1.8,
-      "changePercent": 3.07,
-      "volume": 22031,
-      "prevVolume": 21946,
-      "turnoverRate": 17.3,
-      "turnoverRank": 6,
-      "marketTurnoverRank": "全市場週轉率第 6 名 (17.3%)",
+      "statusLabel": "前30週轉熱門觀察 (週轉#13)",
+      "industry": "其他電子業",
+      "theme": "其他電子業強勢股｜最新單月營收年增 +96.0%",
+      "openPrice": 180.0,
+      "highPrice": 198.0,
+      "lowPrice": 179.0,
+      "price": 192.5,
+      "prevClose": 180.0,
+      "change": 12.5,
+      "changePercent": 6.94,
+      "volume": 20773,
+      "prevVolume": 20600,
+      "turnoverRate": 9.06,
+      "turnoverRank": 13,
+      "marketTurnoverRank": "全市場週轉率第 13 名 (9.06%)",
       "isAth": false,
-      "athPrice": 62.5,
-      "athNote": "❌ 淘汰：收盤 60.4 元未突破歷史最高收盤價 (62.5 元)",
-      "sepRevYoY": 19.67,
+      "athPrice": 222.0,
+      "athNote": "❌ 淘汰：收盤 192.5 元未突破歷史最高收盤價 (222.0 元)",
+      "sepRevYoY": 96.0,
       "scores": {
         "momentum": 82,
-        "turnover": 94,
-        "trend": 85,
+        "turnover": 87,
+        "trend": 95,
         "volume": 95,
-        "fundamental": 84
+        "fundamental": 94
       },
-      "themeDesc": "【公開資訊觀測站＆實盤查核】環科（2413）隸屬電子零組件業，最新單月營收年增率為 +19.67%（所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦）。於 2026-12-03 成交量達 22,031 張（前一交易日 21,946 張），全市場週轉率高達 17.3% 位居全市場第 6 名。",
+      "themeDesc": "【公開資訊觀測站＆實盤查核】盟立（2464）隸屬其他電子業，最新單月營收年增率為 +96.00%（營收增加主係半導體訂單增加所致）。於 2026-12-04 成交量達 20,773 張（前一交易日 20,600 張），全市場週轉率高達 9.06% 位居全市場第 13 名。",
       "catalystPoints": [
-        "2026-12-03 收盤 60.40 元（▲+3.07%），10年歷史最高收盤基準為 62.50 元。",
-        "當日成交量 22,031 張、前一交易日成交量 21,946 張，週轉率 17.3%（全市場第 6 名）。",
-        "最新公布單月營收年增率 +19.67%，所屬電子零組件業，受惠市場主流趨勢與高週轉資金聚焦。"
+        "2026-12-04 收盤 192.50 元（▲+6.94%），10年歷史最高收盤基準為 222.00 元。",
+        "當日成交量 20,773 張、前一交易日成交量 20,600 張，週轉率 9.06%（全市場第 13 名）。",
+        "最新公布單月營收年增率 +96.00%，營收增加主係半導體訂單增加所致。"
       ],
       "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2413&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/2413",
-        "wantgoo": "https://www.wantgoo.com/stock/2413/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid2413.html"
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2464&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/2464",
+        "wantgoo": "https://www.wantgoo.com/stock/2464/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid2464.html"
       },
       "history": [
         {
-          "date": "2026-11-06",
-          "open": 40.4,
-          "high": 43.0,
-          "low": 40.4,
-          "close": 41.95,
-          "volume": 1649
-        },
-        {
           "date": "2026-11-09",
-          "open": 43.25,
-          "high": 46.1,
-          "low": 42.4,
-          "close": 45.3,
-          "volume": 1555
+          "open": 138.5,
+          "high": 148.5,
+          "low": 138.5,
+          "close": 148.5,
+          "volume": 2114
         },
         {
           "date": "2026-11-10",
-          "open": 46.6,
-          "high": 48.2,
-          "low": 45.85,
-          "close": 46.05,
-          "volume": 1526
+          "open": 160.0,
+          "high": 162.5,
+          "low": 151.0,
+          "close": 156.0,
+          "volume": 6810
         },
         {
           "date": "2026-11-11",
-          "open": 45.75,
-          "high": 48.4,
-          "low": 43.15,
-          "close": 47.9,
-          "volume": 3098
+          "open": 160.0,
+          "high": 163.0,
+          "low": 155.0,
+          "close": 163.0,
+          "volume": 6603
         },
         {
           "date": "2026-11-12",
-          "open": 48.45,
-          "high": 52.4,
-          "low": 47.35,
-          "close": 48.5,
-          "volume": 6728
+          "open": 166.0,
+          "high": 167.0,
+          "low": 153.5,
+          "close": 154.5,
+          "volume": 5791
         },
         {
           "date": "2026-11-13",
-          "open": 49.0,
-          "high": 50.8,
-          "low": 47.45,
-          "close": 47.85,
-          "volume": 3768
+          "open": 160.0,
+          "high": 163.0,
+          "low": 158.0,
+          "close": 159.5,
+          "volume": 4344
         },
         {
           "date": "2026-11-16",
-          "open": 48.1,
-          "high": 51.1,
-          "low": 46.8,
-          "close": 46.85,
-          "volume": 5039
+          "open": 159.5,
+          "high": 159.5,
+          "low": 144.0,
+          "close": 144.5,
+          "volume": 5661
         },
         {
           "date": "2026-11-17",
-          "open": 46.2,
-          "high": 51.5,
-          "low": 45.9,
-          "close": 48.5,
-          "volume": 10816
+          "open": 143.0,
+          "high": 144.0,
+          "low": 135.0,
+          "close": 137.0,
+          "volume": 6054
         },
         {
           "date": "2026-11-18",
-          "open": 49.65,
-          "high": 53.3,
-          "low": 49.5,
-          "close": 53.3,
-          "volume": 18248
+          "open": 141.0,
+          "high": 144.5,
+          "low": 128.5,
+          "close": 141.5,
+          "volume": 5766
         },
         {
           "date": "2026-11-19",
-          "open": 53.3,
-          "high": 54.7,
-          "low": 48.0,
-          "close": 48.0,
-          "volume": 15838
+          "open": 141.0,
+          "high": 144.5,
+          "low": 129.0,
+          "close": 130.5,
+          "volume": 7514
         },
         {
           "date": "2026-11-20",
-          "open": 44.15,
-          "high": 45.4,
-          "low": 43.2,
-          "close": 43.2,
-          "volume": 1868
+          "open": 124.0,
+          "high": 125.0,
+          "low": 117.5,
+          "close": 117.5,
+          "volume": 6603
         },
         {
           "date": "2026-11-23",
-          "open": 41.2,
-          "high": 43.55,
-          "low": 40.45,
-          "close": 42.55,
-          "volume": 3066
+          "open": 112.0,
+          "high": 129.0,
+          "low": 111.0,
+          "close": 127.0,
+          "volume": 7054
         },
         {
           "date": "2026-11-24",
-          "open": 46.8,
-          "high": 46.8,
-          "low": 46.4,
-          "close": 46.8,
-          "volume": 962
+          "open": 139.5,
+          "high": 139.5,
+          "low": 139.5,
+          "close": 139.5,
+          "volume": 254
         },
         {
           "date": "2026-11-25",
-          "open": 46.0,
-          "high": 48.95,
-          "low": 43.75,
-          "close": 44.65,
-          "volume": 5676
+          "open": 132.0,
+          "high": 143.0,
+          "low": 127.0,
+          "close": 132.5,
+          "volume": 5451
         },
         {
           "date": "2026-11-26",
-          "open": 46.95,
-          "high": 49.1,
-          "low": 46.95,
-          "close": 49.1,
-          "volume": 4598
+          "open": 137.0,
+          "high": 142.0,
+          "low": 136.0,
+          "close": 142.0,
+          "volume": 3895
         },
         {
           "date": "2026-11-27",
-          "open": 49.95,
-          "high": 54.0,
-          "low": 49.95,
-          "close": 54.0,
-          "volume": 20359
+          "open": 141.5,
+          "high": 142.5,
+          "low": 135.0,
+          "close": 135.0,
+          "volume": 3124
         },
         {
           "date": "2026-11-30",
-          "open": 53.1,
-          "high": 59.4,
-          "low": 52.8,
-          "close": 59.4,
-          "volume": 49337
+          "open": 141.0,
+          "high": 148.5,
+          "low": 141.0,
+          "close": 148.5,
+          "volume": 3564
         },
         {
           "date": "2026-12-01",
-          "open": 63.4,
-          "high": 65.3,
-          "low": 58.8,
-          "close": 59.6,
-          "volume": 62982
+          "open": 162.5,
+          "high": 163.0,
+          "low": 161.0,
+          "close": 163.0,
+          "volume": 3306
         },
         {
           "date": "2026-12-02",
-          "open": 61.9,
-          "high": 63.4,
-          "low": 56.2,
-          "close": 58.6,
-          "volume": 21946
+          "open": 173.0,
+          "high": 179.0,
+          "low": 169.0,
+          "close": 170.5,
+          "volume": 23042
         },
         {
           "date": "2026-12-03",
-          "open": 59.0,
-          "high": 61.4,
-          "low": 57.1,
-          "close": 60.4,
-          "volume": 17677,
-          "isAth": false
-        }
-      ]
-    },
-    {
-      "id": "9933",
-      "name": "中鼎",
-      "market": "上市",
-      "strictPass": false,
-      "statusLabel": "前期入選監控 (🚀 續創歷史新高)",
-      "industry": "其他",
-      "theme": "其他強勢股｜最新單月營收年增 +53.9%",
-      "openPrice": 59.0,
-      "highPrice": 61.5,
-      "lowPrice": 58.2,
-      "price": 61.5,
-      "prevClose": 58.6,
-      "change": 2.9,
-      "changePercent": 4.95,
-      "volume": 13658,
-      "prevVolume": 14125,
-      "turnoverRate": 1.48,
-      "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 1.48%",
-      "isAth": true,
-      "athPrice": 61.5,
-      "athNote": "2026-12-03 收盤 61.5 元（昨收 58.6 元），歷史最高收盤 61.5 元",
-      "sepRevYoY": 53.86,
-      "scores": {
-        "momentum": 96,
-        "turnover": 90,
-        "trend": 95,
-        "volume": 90,
-        "fundamental": 92
-      },
-      "themeDesc": "中鼎（9933）為歷史選股監控標的，2026-12-03 最新收盤價 61.5 元（單日 +2.90 元 / +4.95%），當日成交量 13,658 張（前日 14,125 張）。",
-      "catalystPoints": [
-        "2026-12-03 開盤 59.0、最高 61.5、最低 58.2、收盤 61.5 元（+4.95%）。",
-        "當日成交量 13,658 張、前日成交量 14,125 張，週轉率 1.48%。",
-        "自入選基準價 56.6 元以來，累積漲跌幅為 +8.66%。"
-      ],
-      "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=9933&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/9933",
-        "wantgoo": "https://www.wantgoo.com/stock/9933/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid9933.html"
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "open": 42.0,
-          "high": 45.2,
-          "low": 41.9,
-          "close": 44.4,
-          "volume": 7900
+          "open": 172.5,
+          "high": 182.5,
+          "low": 170.0,
+          "close": 180.0,
+          "volume": 20600
         },
         {
-          "date": "2026-11-09",
-          "open": 44.1,
-          "high": 46.4,
-          "low": 44.1,
-          "close": 45.9,
-          "volume": 4500
-        },
-        {
-          "date": "2026-11-10",
-          "open": 46.5,
-          "high": 48.0,
-          "low": 45.8,
-          "close": 47.9,
-          "volume": 7734
-        },
-        {
-          "date": "2026-11-11",
-          "open": 50.2,
-          "high": 52.6,
-          "low": 50.2,
-          "close": 51.5,
-          "volume": 42369
-        },
-        {
-          "date": "2026-11-12",
-          "open": 51.0,
-          "high": 52.3,
-          "low": 49.05,
-          "close": 49.8,
-          "volume": 14891
-        },
-        {
-          "date": "2026-11-13",
-          "open": 51.0,
-          "high": 52.0,
-          "low": 49.7,
-          "close": 51.6,
-          "volume": 10018
-        },
-        {
-          "date": "2026-11-16",
-          "open": 51.6,
-          "high": 51.8,
-          "low": 50.0,
-          "close": 51.5,
-          "volume": 6717
-        },
-        {
-          "date": "2026-11-17",
-          "open": 52.4,
-          "high": 56.6,
-          "low": 52.4,
-          "close": 56.6,
-          "volume": 53217
-        },
-        {
-          "date": "2026-11-18",
-          "open": 56.8,
-          "high": 59.3,
-          "low": 55.3,
-          "close": 57.5,
-          "volume": 71001
-        },
-        {
-          "date": "2026-11-19",
-          "open": 58.0,
-          "high": 58.4,
-          "low": 55.1,
-          "close": 56.6,
-          "volume": 28276
-        },
-        {
-          "date": "2026-11-20",
-          "open": 55.1,
-          "high": 55.6,
-          "low": 51.2,
-          "close": 51.5,
-          "volume": 25564
-        },
-        {
-          "date": "2026-11-23",
-          "open": 49.75,
-          "high": 53.5,
-          "low": 49.75,
-          "close": 51.9,
-          "volume": 18818
-        },
-        {
-          "date": "2026-11-24",
-          "open": 55.8,
-          "high": 56.8,
-          "low": 53.3,
-          "close": 54.0,
-          "volume": 47923
-        },
-        {
-          "date": "2026-11-25",
-          "open": 52.6,
-          "high": 56.6,
-          "low": 50.2,
-          "close": 52.5,
-          "volume": 21003
-        },
-        {
-          "date": "2026-11-26",
-          "open": 53.0,
-          "high": 55.0,
-          "low": 52.6,
-          "close": 54.9,
-          "volume": 10240
-        },
-        {
-          "date": "2026-11-27",
-          "open": 54.9,
-          "high": 56.5,
-          "low": 54.1,
-          "close": 54.1,
-          "volume": 10653
-        },
-        {
-          "date": "2026-11-30",
-          "open": 56.0,
-          "high": 59.1,
-          "low": 56.0,
-          "close": 58.3,
-          "volume": 17968
-        },
-        {
-          "date": "2026-12-01",
-          "open": 57.2,
-          "high": 59.4,
-          "low": 56.7,
-          "close": 59.1,
-          "volume": 15874
-        },
-        {
-          "date": "2026-12-02",
-          "open": 60.1,
-          "high": 61.1,
-          "low": 58.5,
-          "close": 58.6,
-          "volume": 14125
-        },
-        {
-          "date": "2026-12-03",
-          "open": 59.0,
-          "high": 61.5,
-          "low": 58.2,
-          "close": 61.5,
-          "volume": 13658,
-          "isAth": true
-        }
-      ]
-    },
-    {
-      "id": "6108",
-      "name": "競國",
-      "market": "上市",
-      "strictPass": false,
-      "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
-      "industry": "電子零組件業",
-      "theme": "電子零組件業強勢股｜最新單月營收年增 +86.7%",
-      "openPrice": 35.75,
-      "highPrice": 38.85,
-      "lowPrice": 35.75,
-      "price": 38.85,
-      "prevClose": 35.35,
-      "change": 3.5,
-      "changePercent": 9.9,
-      "volume": 8128,
-      "prevVolume": 7692,
-      "turnoverRate": 7.13,
-      "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 7.13%",
-      "isAth": false,
-      "athPrice": 42.5,
-      "athNote": "2026-12-03 收盤 38.85 元（昨收 35.35 元），歷史最高收盤 42.5 元",
-      "sepRevYoY": 86.67,
-      "scores": {
-        "momentum": 96,
-        "turnover": 90,
-        "trend": 95,
-        "volume": 90,
-        "fundamental": 92
-      },
-      "themeDesc": "競國（6108）為歷史選股監控標的，2026-12-03 最新收盤價 38.85 元（單日 +3.50 元 / +9.90%），當日成交量 8,128 張（前日 7,692 張）。",
-      "catalystPoints": [
-        "2026-12-03 開盤 35.75、最高 38.85、最低 35.75、收盤 38.85 元（+9.90%）。",
-        "當日成交量 8,128 張、前日成交量 7,692 張，週轉率 7.13%。",
-        "自入選基準價 39.3 元以來，累積漲跌幅為 -1.15%。"
-      ],
-      "links": {
-        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=6108&CHT_CAT=DATE",
-        "cnyes": "https://www.cnyes.com/twstock/6108",
-        "wantgoo": "https://www.wantgoo.com/stock/6108/technical-chart",
-        "tpex": "https://pchome.megatime.com.tw/stock/sid6108.html"
-      },
-      "history": [
-        {
-          "date": "2026-11-06",
-          "open": 25.0,
-          "high": 28.0,
-          "low": 25.0,
-          "close": 26.9,
-          "volume": 2882
-        },
-        {
-          "date": "2026-11-09",
-          "open": 29.55,
-          "high": 29.55,
-          "low": 29.55,
-          "close": 29.55,
-          "volume": 1270
-        },
-        {
-          "date": "2026-11-10",
-          "open": 32.4,
-          "high": 32.5,
-          "low": 31.6,
-          "close": 32.5,
-          "volume": 5395
-        },
-        {
-          "date": "2026-11-11",
-          "open": 35.75,
-          "high": 35.75,
-          "low": 35.75,
-          "close": 35.75,
-          "volume": 2210
-        },
-        {
-          "date": "2026-11-12",
-          "open": 39.3,
-          "high": 39.3,
-          "low": 39.05,
-          "close": 39.3,
-          "volume": 7693
-        },
-        {
-          "date": "2026-11-13",
-          "open": 40.85,
-          "high": 43.2,
-          "low": 39.55,
-          "close": 41.0,
-          "volume": 25142
-        },
-        {
-          "date": "2026-11-16",
-          "open": 44.0,
-          "high": 44.05,
-          "low": 39.85,
-          "close": 40.4,
-          "volume": 22561
-        },
-        {
-          "date": "2026-11-17",
-          "open": 39.7,
-          "high": 44.4,
-          "low": 37.95,
-          "close": 41.45,
-          "volume": 5745
-        },
-        {
-          "date": "2026-11-18",
-          "open": 43.1,
-          "high": 43.6,
-          "low": 39.7,
-          "close": 42.5,
-          "volume": 4271
-        },
-        {
-          "date": "2026-11-19",
-          "open": 42.6,
-          "high": 42.6,
-          "low": 38.25,
-          "close": 38.25,
-          "volume": 2874
-        },
-        {
-          "date": "2026-11-20",
-          "open": 34.45,
-          "high": 34.45,
-          "low": 34.45,
-          "close": 34.45,
-          "volume": 655
-        },
-        {
-          "date": "2026-11-23",
-          "open": 31.3,
-          "high": 33.9,
-          "low": 31.05,
-          "close": 31.05,
-          "volume": 3226
-        },
-        {
-          "date": "2026-11-24",
-          "open": 34.15,
-          "high": 34.15,
-          "low": 34.15,
-          "close": 34.15,
-          "volume": 1389
-        },
-        {
-          "date": "2026-11-25",
-          "open": 31.2,
-          "high": 34.8,
-          "low": 31.0,
-          "close": 31.45,
-          "volume": 4835
-        },
-        {
-          "date": "2026-11-26",
-          "open": 32.8,
-          "high": 33.9,
-          "low": 31.3,
-          "close": 32.9,
-          "volume": 4333
-        },
-        {
-          "date": "2026-11-27",
-          "open": 32.55,
-          "high": 33.65,
-          "low": 31.5,
-          "close": 31.6,
-          "volume": 3676
-        },
-        {
-          "date": "2026-11-30",
-          "open": 32.8,
-          "high": 34.75,
-          "low": 32.8,
-          "close": 34.75,
-          "volume": 1919
-        },
-        {
-          "date": "2026-12-01",
-          "open": 36.6,
-          "high": 38.2,
-          "low": 34.7,
-          "close": 37.2,
-          "volume": 8468
-        },
-        {
-          "date": "2026-12-02",
-          "open": 37.7,
-          "high": 38.15,
-          "low": 34.8,
-          "close": 35.35,
-          "volume": 7692
-        },
-        {
-          "date": "2026-12-03",
-          "open": 35.75,
-          "high": 38.85,
-          "low": 35.75,
-          "close": 38.85,
-          "volume": 8128,
+          "date": "2026-12-04",
+          "open": 180.0,
+          "high": 198.0,
+          "low": 179.0,
+          "close": 192.5,
+          "volume": 18701,
           "isAth": false
         }
       ]
@@ -1668,37 +1047,37 @@
       "name": "台玻",
       "market": "上市",
       "strictPass": false,
-      "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
+      "statusLabel": "前30週轉熱門觀察 (週轉#15)",
       "industry": "玻璃陶瓷",
-      "theme": "玻璃陶瓷強勢股｜最新單月營收年增 +34.1%",
-      "openPrice": 67.3,
-      "highPrice": 70.7,
-      "lowPrice": 66.5,
-      "price": 68.7,
-      "prevClose": 66.1,
-      "change": 2.6,
-      "changePercent": 3.93,
-      "volume": 248732,
-      "prevVolume": 266407,
-      "turnoverRate": 9.19,
-      "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 9.19%",
+      "theme": "玻璃陶瓷強勢股｜最新單月營收年增 +56.5%",
+      "openPrice": 69.3,
+      "highPrice": 70.2,
+      "lowPrice": 67.3,
+      "price": 68.8,
+      "prevClose": 68.7,
+      "change": 0.1,
+      "changePercent": 0.15,
+      "volume": 249170,
+      "prevVolume": 248488,
+      "turnoverRate": 8.57,
+      "turnoverRank": 15,
+      "marketTurnoverRank": "全市場週轉率第 15 名 (8.57%)",
       "isAth": false,
       "athPrice": 85.1,
-      "athNote": "2026-12-03 收盤 68.7 元（昨收 66.1 元），歷史最高收盤 85.1 元",
+      "athNote": "❌ 淘汰：收盤 68.8 元未突破歷史最高收盤價 (85.1 元)",
       "sepRevYoY": 56.49,
       "scores": {
-        "momentum": 96,
-        "turnover": 90,
+        "momentum": 82,
+        "turnover": 85,
         "trend": 95,
-        "volume": 90,
-        "fundamental": 92
+        "volume": 95,
+        "fundamental": 94
       },
-      "themeDesc": "台玻（1802）為歷史選股監控標的，2026-12-03 最新收盤價 68.7 元（單日 +2.60 元 / +3.93%），當日成交量 248,732 張（前日 266,407 張）。",
+      "themeDesc": "【公開資訊觀測站＆實盤查核】台玻（1802）隸屬玻璃陶瓷，最新單月營收年增率為 +56.49%（AI與智能產業的蓬勃發展，帶動整體供應鏈的明顯成長，玻纖布的需求增加。）。於 2026-12-04 成交量達 249,170 張（前一交易日 248,488 張），全市場週轉率高達 8.57% 位居全市場第 15 名。",
       "catalystPoints": [
-        "2026-12-03 開盤 67.3、最高 70.7、最低 66.5、收盤 68.7 元（+3.93%）。",
-        "當日成交量 248,732 張、前日成交量 266,407 張，週轉率 9.19%。",
-        "自入選基準價 69.8 元以來，累積漲跌幅為 -1.58%。"
+        "2026-12-04 收盤 68.80 元（▲+0.15%），10年歷史最高收盤基準為 85.10 元。",
+        "當日成交量 249,170 張、前一交易日成交量 248,488 張，週轉率 8.57%（全市場第 15 名）。",
+        "最新公布單月營收年增率 +56.49%，AI與智能產業的蓬勃發展，帶動整體供應鏈的明顯成長，玻纖布的需求增加。。"
       ],
       "links": {
         "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=1802&CHT_CAT=DATE",
@@ -1707,14 +1086,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid1802.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 54.1,
-          "high": 59.6,
-          "low": 54.1,
-          "close": 57.8,
-          "volume": 86047
-        },
         {
           "date": "2026-11-09",
           "open": 59.2,
@@ -1865,7 +1236,636 @@
           "high": 70.7,
           "low": 66.5,
           "close": 68.7,
-          "volume": 248732,
+          "volume": 248488
+        },
+        {
+          "date": "2026-12-04",
+          "open": 69.3,
+          "high": 70.2,
+          "low": 67.3,
+          "close": 68.8,
+          "volume": 72270,
+          "isAth": false
+        }
+      ]
+    },
+    {
+      "id": "2355",
+      "name": "敬鵬",
+      "market": "上市",
+      "strictPass": false,
+      "statusLabel": "前期入選監控 (🛡️ 守穩基準價之上)",
+      "industry": "電子零組件業",
+      "theme": "電子零組件業強勢股｜最新單月營收年增 +33.0%",
+      "openPrice": 76.7,
+      "highPrice": 77.9,
+      "lowPrice": 73.6,
+      "price": 75.2,
+      "prevClose": 76.7,
+      "change": -1.5,
+      "changePercent": -1.96,
+      "volume": 51562,
+      "prevVolume": 83810,
+      "turnoverRate": 21.19,
+      "turnoverRank": 25,
+      "marketTurnoverRank": "週轉率 21.19%",
+      "isAth": false,
+      "athPrice": 76.7,
+      "athNote": "2026-12-04 收盤 75.2 元（昨收 76.7 元），歷史最高收盤 76.7 元",
+      "sepRevYoY": 33.02,
+      "scores": {
+        "momentum": 78,
+        "turnover": 90,
+        "trend": 95,
+        "volume": 90,
+        "fundamental": 92
+      },
+      "themeDesc": "敬鵬（2355）為歷史選股監控標的，2026-12-04 最新收盤價 75.2 元（單日 -1.50 元 / -1.96%），當日成交量 51,562 張（前日 83,810 張）。",
+      "catalystPoints": [
+        "2026-12-04 開盤 76.7、最高 77.9、最低 73.6、收盤 75.2 元（-1.96%）。",
+        "當日成交量 51,562 張、前日成交量 83,810 張，週轉率 21.19%。",
+        "自入選基準價 69.8 元以來，累積漲跌幅為 +7.74%。"
+      ],
+      "links": {
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2355&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/2355",
+        "wantgoo": "https://www.wantgoo.com/stock/2355/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid2355.html"
+      },
+      "history": [
+        {
+          "date": "2026-11-09",
+          "open": 48.4,
+          "high": 51.9,
+          "low": 48.0,
+          "close": 50.2,
+          "volume": 8149
+        },
+        {
+          "date": "2026-11-10",
+          "open": 51.0,
+          "high": 54.4,
+          "low": 51.0,
+          "close": 52.5,
+          "volume": 14269
+        },
+        {
+          "date": "2026-11-11",
+          "open": 52.7,
+          "high": 55.5,
+          "low": 51.2,
+          "close": 55.2,
+          "volume": 20725
+        },
+        {
+          "date": "2026-11-12",
+          "open": 60.7,
+          "high": 60.7,
+          "low": 58.7,
+          "close": 60.7,
+          "volume": 38711
+        },
+        {
+          "date": "2026-11-13",
+          "open": 61.0,
+          "high": 66.7,
+          "low": 60.0,
+          "close": 65.9,
+          "volume": 103437
+        },
+        {
+          "date": "2026-11-16",
+          "open": 65.9,
+          "high": 66.4,
+          "low": 60.1,
+          "close": 60.3,
+          "volume": 58331
+        },
+        {
+          "date": "2026-11-17",
+          "open": 58.8,
+          "high": 60.2,
+          "low": 55.7,
+          "close": 56.5,
+          "volume": 39507
+        },
+        {
+          "date": "2026-11-18",
+          "open": 58.3,
+          "high": 60.6,
+          "low": 53.1,
+          "close": 58.6,
+          "volume": 60217
+        },
+        {
+          "date": "2026-11-19",
+          "open": 55.3,
+          "high": 58.6,
+          "low": 52.8,
+          "close": 53.3,
+          "volume": 45633
+        },
+        {
+          "date": "2026-11-20",
+          "open": 50.0,
+          "high": 52.1,
+          "low": 48.3,
+          "close": 48.75,
+          "volume": 26192
+        },
+        {
+          "date": "2026-11-23",
+          "open": 50.6,
+          "high": 53.6,
+          "low": 50.1,
+          "close": 53.6,
+          "volume": 29945
+        },
+        {
+          "date": "2026-11-24",
+          "open": 58.9,
+          "high": 58.9,
+          "low": 58.9,
+          "close": 58.9,
+          "volume": 1965
+        },
+        {
+          "date": "2026-11-25",
+          "open": 57.6,
+          "high": 60.2,
+          "low": 53.1,
+          "close": 54.8,
+          "volume": 44895
+        },
+        {
+          "date": "2026-11-26",
+          "open": 57.3,
+          "high": 60.2,
+          "low": 57.3,
+          "close": 60.2,
+          "volume": 35748
+        },
+        {
+          "date": "2026-11-27",
+          "open": 61.0,
+          "high": 62.3,
+          "low": 57.8,
+          "close": 59.2,
+          "volume": 61776
+        },
+        {
+          "date": "2026-11-30",
+          "open": 61.9,
+          "high": 65.1,
+          "low": 61.6,
+          "close": 65.1,
+          "volume": 49786
+        },
+        {
+          "date": "2026-12-01",
+          "open": 68.0,
+          "high": 71.6,
+          "low": 66.8,
+          "close": 71.6,
+          "volume": 56712
+        },
+        {
+          "date": "2026-12-02",
+          "open": 74.2,
+          "high": 75.7,
+          "low": 67.1,
+          "close": 69.8,
+          "volume": 171414
+        },
+        {
+          "date": "2026-12-03",
+          "open": 71.1,
+          "high": 76.7,
+          "low": 68.0,
+          "close": 76.7,
+          "volume": 83810
+        },
+        {
+          "date": "2026-12-04",
+          "open": 76.7,
+          "high": 77.9,
+          "low": 73.6,
+          "close": 75.2,
+          "volume": 51562,
+          "isAth": false
+        }
+      ]
+    },
+    {
+      "id": "9933",
+      "name": "中鼎",
+      "market": "上市",
+      "strictPass": false,
+      "statusLabel": "前期入選監控 (🛡️ 守穩基準價之上)",
+      "industry": "其他",
+      "theme": "其他強勢股｜最新單月營收年增 +53.9%",
+      "openPrice": 61.5,
+      "highPrice": 64.2,
+      "lowPrice": 61.1,
+      "price": 61.3,
+      "prevClose": 61.5,
+      "change": -0.2,
+      "changePercent": -0.33,
+      "volume": 7999,
+      "prevVolume": 13538,
+      "turnoverRate": 1.42,
+      "turnoverRank": 25,
+      "marketTurnoverRank": "週轉率 1.42%",
+      "isAth": false,
+      "athPrice": 61.5,
+      "athNote": "2026-12-04 收盤 61.3 元（昨收 61.5 元），歷史最高收盤 61.5 元",
+      "sepRevYoY": 53.86,
+      "scores": {
+        "momentum": 78,
+        "turnover": 90,
+        "trend": 95,
+        "volume": 90,
+        "fundamental": 92
+      },
+      "themeDesc": "中鼎（9933）為歷史選股監控標的，2026-12-04 最新收盤價 61.3 元（單日 -0.20 元 / -0.33%），當日成交量 7,999 張（前日 13,538 張）。",
+      "catalystPoints": [
+        "2026-12-04 開盤 61.5、最高 64.2、最低 61.1、收盤 61.3 元（-0.33%）。",
+        "當日成交量 7,999 張、前日成交量 13,538 張，週轉率 1.42%。",
+        "自入選基準價 56.6 元以來，累積漲跌幅為 +8.30%。"
+      ],
+      "links": {
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=9933&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/9933",
+        "wantgoo": "https://www.wantgoo.com/stock/9933/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid9933.html"
+      },
+      "history": [
+        {
+          "date": "2026-11-09",
+          "open": 44.1,
+          "high": 46.4,
+          "low": 44.1,
+          "close": 45.9,
+          "volume": 4500
+        },
+        {
+          "date": "2026-11-10",
+          "open": 46.5,
+          "high": 48.0,
+          "low": 45.8,
+          "close": 47.9,
+          "volume": 7734
+        },
+        {
+          "date": "2026-11-11",
+          "open": 50.2,
+          "high": 52.6,
+          "low": 50.2,
+          "close": 51.5,
+          "volume": 42369
+        },
+        {
+          "date": "2026-11-12",
+          "open": 51.0,
+          "high": 52.3,
+          "low": 49.05,
+          "close": 49.8,
+          "volume": 14891
+        },
+        {
+          "date": "2026-11-13",
+          "open": 51.0,
+          "high": 52.0,
+          "low": 49.7,
+          "close": 51.6,
+          "volume": 10018
+        },
+        {
+          "date": "2026-11-16",
+          "open": 51.6,
+          "high": 51.8,
+          "low": 50.0,
+          "close": 51.5,
+          "volume": 6717
+        },
+        {
+          "date": "2026-11-17",
+          "open": 52.4,
+          "high": 56.6,
+          "low": 52.4,
+          "close": 56.6,
+          "volume": 53217
+        },
+        {
+          "date": "2026-11-18",
+          "open": 56.8,
+          "high": 59.3,
+          "low": 55.3,
+          "close": 57.5,
+          "volume": 71001
+        },
+        {
+          "date": "2026-11-19",
+          "open": 58.0,
+          "high": 58.4,
+          "low": 55.1,
+          "close": 56.6,
+          "volume": 28276
+        },
+        {
+          "date": "2026-11-20",
+          "open": 55.1,
+          "high": 55.6,
+          "low": 51.2,
+          "close": 51.5,
+          "volume": 25564
+        },
+        {
+          "date": "2026-11-23",
+          "open": 49.75,
+          "high": 53.5,
+          "low": 49.75,
+          "close": 51.9,
+          "volume": 18818
+        },
+        {
+          "date": "2026-11-24",
+          "open": 55.8,
+          "high": 56.8,
+          "low": 53.3,
+          "close": 54.0,
+          "volume": 47923
+        },
+        {
+          "date": "2026-11-25",
+          "open": 52.6,
+          "high": 56.6,
+          "low": 50.2,
+          "close": 52.5,
+          "volume": 21003
+        },
+        {
+          "date": "2026-11-26",
+          "open": 53.0,
+          "high": 55.0,
+          "low": 52.6,
+          "close": 54.9,
+          "volume": 10240
+        },
+        {
+          "date": "2026-11-27",
+          "open": 54.9,
+          "high": 56.5,
+          "low": 54.1,
+          "close": 54.1,
+          "volume": 10653
+        },
+        {
+          "date": "2026-11-30",
+          "open": 56.0,
+          "high": 59.1,
+          "low": 56.0,
+          "close": 58.3,
+          "volume": 17968
+        },
+        {
+          "date": "2026-12-01",
+          "open": 57.2,
+          "high": 59.4,
+          "low": 56.7,
+          "close": 59.1,
+          "volume": 15874
+        },
+        {
+          "date": "2026-12-02",
+          "open": 60.1,
+          "high": 61.1,
+          "low": 58.5,
+          "close": 58.6,
+          "volume": 14125
+        },
+        {
+          "date": "2026-12-03",
+          "open": 59.0,
+          "high": 61.5,
+          "low": 58.2,
+          "close": 61.5,
+          "volume": 13538
+        },
+        {
+          "date": "2026-12-04",
+          "open": 61.5,
+          "high": 64.2,
+          "low": 61.1,
+          "close": 61.3,
+          "volume": 7999,
+          "isAth": false
+        }
+      ]
+    },
+    {
+      "id": "6108",
+      "name": "競國",
+      "market": "上市",
+      "strictPass": false,
+      "statusLabel": "前期入選監控 (🛡️ 守穩基準價之上)",
+      "industry": "電子零組件業",
+      "theme": "電子零組件業強勢股｜最新單月營收年增 +86.7%",
+      "openPrice": 39.5,
+      "highPrice": 41.0,
+      "lowPrice": 38.4,
+      "price": 39.35,
+      "prevClose": 38.85,
+      "change": 0.5,
+      "changePercent": 1.29,
+      "volume": 8472,
+      "prevVolume": 8090,
+      "turnoverRate": 7.52,
+      "turnoverRank": 25,
+      "marketTurnoverRank": "週轉率 7.52%",
+      "isAth": false,
+      "athPrice": 42.5,
+      "athNote": "2026-12-04 收盤 39.35 元（昨收 38.85 元），歷史最高收盤 42.5 元",
+      "sepRevYoY": 86.67,
+      "scores": {
+        "momentum": 96,
+        "turnover": 90,
+        "trend": 95,
+        "volume": 90,
+        "fundamental": 92
+      },
+      "themeDesc": "競國（6108）為歷史選股監控標的，2026-12-04 最新收盤價 39.35 元（單日 +0.50 元 / +1.29%），當日成交量 8,472 張（前日 8,090 張）。",
+      "catalystPoints": [
+        "2026-12-04 開盤 39.5、最高 41.0、最低 38.4、收盤 39.35 元（+1.29%）。",
+        "當日成交量 8,472 張、前日成交量 8,090 張，週轉率 7.52%。",
+        "自入選基準價 39.3 元以來，累積漲跌幅為 +0.13%。"
+      ],
+      "links": {
+        "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=6108&CHT_CAT=DATE",
+        "cnyes": "https://www.cnyes.com/twstock/6108",
+        "wantgoo": "https://www.wantgoo.com/stock/6108/technical-chart",
+        "tpex": "https://pchome.megatime.com.tw/stock/sid6108.html"
+      },
+      "history": [
+        {
+          "date": "2026-11-09",
+          "open": 29.55,
+          "high": 29.55,
+          "low": 29.55,
+          "close": 29.55,
+          "volume": 1270
+        },
+        {
+          "date": "2026-11-10",
+          "open": 32.4,
+          "high": 32.5,
+          "low": 31.6,
+          "close": 32.5,
+          "volume": 5395
+        },
+        {
+          "date": "2026-11-11",
+          "open": 35.75,
+          "high": 35.75,
+          "low": 35.75,
+          "close": 35.75,
+          "volume": 2210
+        },
+        {
+          "date": "2026-11-12",
+          "open": 39.3,
+          "high": 39.3,
+          "low": 39.05,
+          "close": 39.3,
+          "volume": 7693
+        },
+        {
+          "date": "2026-11-13",
+          "open": 40.85,
+          "high": 43.2,
+          "low": 39.55,
+          "close": 41.0,
+          "volume": 25142
+        },
+        {
+          "date": "2026-11-16",
+          "open": 44.0,
+          "high": 44.05,
+          "low": 39.85,
+          "close": 40.4,
+          "volume": 22561
+        },
+        {
+          "date": "2026-11-17",
+          "open": 39.7,
+          "high": 44.4,
+          "low": 37.95,
+          "close": 41.45,
+          "volume": 5745
+        },
+        {
+          "date": "2026-11-18",
+          "open": 43.1,
+          "high": 43.6,
+          "low": 39.7,
+          "close": 42.5,
+          "volume": 4271
+        },
+        {
+          "date": "2026-11-19",
+          "open": 42.6,
+          "high": 42.6,
+          "low": 38.25,
+          "close": 38.25,
+          "volume": 2874
+        },
+        {
+          "date": "2026-11-20",
+          "open": 34.45,
+          "high": 34.45,
+          "low": 34.45,
+          "close": 34.45,
+          "volume": 655
+        },
+        {
+          "date": "2026-11-23",
+          "open": 31.3,
+          "high": 33.9,
+          "low": 31.05,
+          "close": 31.05,
+          "volume": 3226
+        },
+        {
+          "date": "2026-11-24",
+          "open": 34.15,
+          "high": 34.15,
+          "low": 34.15,
+          "close": 34.15,
+          "volume": 1389
+        },
+        {
+          "date": "2026-11-25",
+          "open": 31.2,
+          "high": 34.8,
+          "low": 31.0,
+          "close": 31.45,
+          "volume": 4835
+        },
+        {
+          "date": "2026-11-26",
+          "open": 32.8,
+          "high": 33.9,
+          "low": 31.3,
+          "close": 32.9,
+          "volume": 4333
+        },
+        {
+          "date": "2026-11-27",
+          "open": 32.55,
+          "high": 33.65,
+          "low": 31.5,
+          "close": 31.6,
+          "volume": 3676
+        },
+        {
+          "date": "2026-11-30",
+          "open": 32.8,
+          "high": 34.75,
+          "low": 32.8,
+          "close": 34.75,
+          "volume": 1919
+        },
+        {
+          "date": "2026-12-01",
+          "open": 36.6,
+          "high": 38.2,
+          "low": 34.7,
+          "close": 37.2,
+          "volume": 8468
+        },
+        {
+          "date": "2026-12-02",
+          "open": 37.7,
+          "high": 38.15,
+          "low": 34.8,
+          "close": 35.35,
+          "volume": 7692
+        },
+        {
+          "date": "2026-12-03",
+          "open": 35.75,
+          "high": 38.85,
+          "low": 35.75,
+          "close": 38.85,
+          "volume": 8090
+        },
+        {
+          "date": "2026-12-04",
+          "open": 39.5,
+          "high": 41.0,
+          "low": 38.4,
+          "close": 39.35,
+          "volume": 8472,
           "isAth": false
         }
       ]
@@ -1875,37 +1875,37 @@
       "name": "佳大",
       "market": "上市",
       "strictPass": false,
-      "statusLabel": "前期入選監控 (🛡️ 守穩基準價之上)",
+      "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
       "industry": "鋼鐵工業",
       "theme": "鋼鐵工業強勢股｜最新單月營收年增 -7.5%",
-      "openPrice": 67.5,
-      "highPrice": 68.6,
-      "lowPrice": 65.7,
-      "price": 68.2,
-      "prevClose": 66.9,
-      "change": 1.3,
-      "changePercent": 1.94,
-      "volume": 501,
-      "prevVolume": 697,
-      "turnoverRate": 0.59,
+      "openPrice": 68.3,
+      "highPrice": 68.5,
+      "lowPrice": 66.8,
+      "price": 66.8,
+      "prevClose": 68.2,
+      "change": -1.4,
+      "changePercent": -2.05,
+      "volume": 107,
+      "prevVolume": 496,
+      "turnoverRate": 0.42,
       "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 0.59%",
+      "marketTurnoverRank": "週轉率 0.42%",
       "isAth": false,
       "athPrice": 80.5,
-      "athNote": "2026-12-03 收盤 68.2 元（昨收 66.9 元），歷史最高收盤 80.5 元",
+      "athNote": "2026-12-04 收盤 66.8 元（昨收 68.2 元），歷史最高收盤 80.5 元",
       "sepRevYoY": -12.98,
       "scores": {
-        "momentum": 96,
+        "momentum": 78,
         "turnover": 90,
         "trend": 95,
         "volume": 90,
         "fundamental": 92
       },
-      "themeDesc": "佳大（2033）為歷史選股監控標的，2026-12-03 最新收盤價 68.2 元（單日 +1.30 元 / +1.94%），當日成交量 501 張（前日 697 張）。",
+      "themeDesc": "佳大（2033）為歷史選股監控標的，2026-12-04 最新收盤價 66.8 元（單日 -1.40 元 / -2.05%），當日成交量 107 張（前日 496 張）。",
       "catalystPoints": [
-        "2026-12-03 開盤 67.5、最高 68.6、最低 65.7、收盤 68.2 元（+1.94%）。",
-        "當日成交量 501 張、前日成交量 697 張，週轉率 0.59%。",
-        "自入選基準價 67.5 元以來，累積漲跌幅為 +1.04%。"
+        "2026-12-04 開盤 68.3、最高 68.5、最低 66.8、收盤 66.8 元（-2.05%）。",
+        "當日成交量 107 張、前日成交量 496 張，週轉率 0.42%。",
+        "自入選基準價 67.5 元以來，累積漲跌幅為 -1.04%。"
       ],
       "links": {
         "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=2033&CHT_CAT=DATE",
@@ -1914,14 +1914,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid2033.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 68.4,
-          "high": 76.5,
-          "low": 68.2,
-          "close": 71.8,
-          "volume": 5600
-        },
         {
           "date": "2026-11-09",
           "open": 71.0,
@@ -2072,7 +2064,15 @@
           "high": 68.6,
           "low": 65.7,
           "close": 68.2,
-          "volume": 501,
+          "volume": 496
+        },
+        {
+          "date": "2026-12-04",
+          "open": 68.3,
+          "high": 68.5,
+          "low": 66.8,
+          "close": 66.8,
+          "volume": 107,
           "isAth": false
         }
       ]
@@ -2082,36 +2082,36 @@
       "name": "天品",
       "market": "上櫃",
       "strictPass": false,
-      "statusLabel": "前期入選監控 (🚀 續創歷史新高)",
+      "statusLabel": "前期入選監控 (🛡️ 守穩基準價之上)",
       "industry": "AI / 先進製程供應鏈",
       "theme": "奈科潔淨科技 AI 水冷板高潔淨清洗",
-      "openPrice": 175.0,
+      "openPrice": 175.5,
       "highPrice": 176.0,
       "lowPrice": 175.0,
       "price": 175.5,
-      "prevClose": 175.0,
-      "change": 0.5,
-      "changePercent": 0.29,
-      "volume": 9709,
-      "prevVolume": 10028,
+      "prevClose": 175.5,
+      "change": 0.0,
+      "changePercent": 0.0,
+      "volume": 3733,
+      "prevVolume": 9704,
       "turnoverRate": 0.0,
       "turnoverRank": 25,
       "marketTurnoverRank": "週轉率 0.0%",
-      "isAth": true,
+      "isAth": false,
       "athPrice": 175.5,
-      "athNote": "2026-12-03 收盤 175.5 元（昨收 175.0 元），歷史最高收盤 175.5 元",
+      "athNote": "2026-12-04 收盤 175.5 元（昨收 175.5 元），歷史最高收盤 175.5 元",
       "sepRevYoY": 143.5,
       "scores": {
-        "momentum": 96,
+        "momentum": 78,
         "turnover": 90,
         "trend": 95,
         "volume": 90,
         "fundamental": 92
       },
-      "themeDesc": "天品（6199）為歷史選股監控標的，2026-12-03 最新收盤價 175.5 元（單日 +0.50 元 / +0.29%），當日成交量 9,709 張（前日 10,028 張）。",
+      "themeDesc": "天品（6199）為歷史選股監控標的，2026-12-04 最新收盤價 175.5 元（單日 +0.00 元 / +0.00%），當日成交量 3,733 張（前日 9,704 張）。",
       "catalystPoints": [
-        "2026-12-03 開盤 175.0、最高 176.0、最低 175.0、收盤 175.5 元（+0.29%）。",
-        "當日成交量 9,709 張、前日成交量 10,028 張，週轉率 0.0%。",
+        "2026-12-04 開盤 175.5、最高 176.0、最低 175.0、收盤 175.5 元（+0.00%）。",
+        "當日成交量 3,733 張、前日成交量 9,704 張，週轉率 0.0%。",
         "自入選基準價 153.0 元以來，累積漲跌幅為 +14.71%。"
       ],
       "links": {
@@ -2121,14 +2121,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid6199.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 167.0,
-          "high": 171.0,
-          "low": 156.0,
-          "close": 163.5,
-          "volume": 20932
-        },
         {
           "date": "2026-11-09",
           "open": 164.0,
@@ -2279,7 +2271,15 @@
           "high": 176.0,
           "low": 175.0,
           "close": 175.5,
-          "volume": 9709,
+          "volume": 9704
+        },
+        {
+          "date": "2026-12-04",
+          "open": 175.5,
+          "high": 176.0,
+          "low": 175.0,
+          "close": 175.5,
+          "volume": 3733,
           "isAth": true
         }
       ]
@@ -2292,34 +2292,34 @@
       "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
       "industry": "電機機械",
       "theme": "AI PCB 鑽孔機長單至2027＋先進封裝設備",
-      "openPrice": 42.8,
-      "highPrice": 44.05,
-      "lowPrice": 41.25,
-      "price": 43.8,
-      "prevClose": 42.65,
-      "change": 1.15,
-      "changePercent": 2.7,
-      "volume": 38608,
-      "prevVolume": 28321,
-      "turnoverRate": 11.15,
+      "openPrice": 44.6,
+      "highPrice": 44.7,
+      "lowPrice": 42.4,
+      "price": 42.95,
+      "prevClose": 43.8,
+      "change": -0.85,
+      "changePercent": -1.94,
+      "volume": 6365,
+      "prevVolume": 38381,
+      "turnoverRate": 15.19,
       "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 11.15%",
+      "marketTurnoverRank": "週轉率 15.19%",
       "isAth": false,
       "athPrice": 60.3,
-      "athNote": "2026-12-03 收盤 43.8 元（昨收 42.65 元），歷史最高收盤 60.3 元",
+      "athNote": "2026-12-04 收盤 42.95 元（昨收 43.8 元），歷史最高收盤 60.3 元",
       "sepRevYoY": -12.06,
       "scores": {
-        "momentum": 96,
+        "momentum": 78,
         "turnover": 90,
         "trend": 95,
         "volume": 90,
         "fundamental": 92
       },
-      "themeDesc": "東台（4526）為歷史選股監控標的，2026-12-03 最新收盤價 43.8 元（單日 +1.15 元 / +2.70%），當日成交量 38,608 張（前日 28,321 張）。",
+      "themeDesc": "東台（4526）為歷史選股監控標的，2026-12-04 最新收盤價 42.95 元（單日 -0.85 元 / -1.94%），當日成交量 6,365 張（前日 38,381 張）。",
       "catalystPoints": [
-        "2026-12-03 開盤 42.8、最高 44.05、最低 41.25、收盤 43.8 元（+2.70%）。",
-        "當日成交量 38,608 張、前日成交量 28,321 張，週轉率 11.15%。",
-        "自入選基準價 45.15 元以來，累積漲跌幅為 -2.99%。"
+        "2026-12-04 開盤 44.6、最高 44.7、最低 42.4、收盤 42.95 元（-1.94%）。",
+        "當日成交量 6,365 張、前日成交量 38,381 張，週轉率 15.19%。",
+        "自入選基準價 45.15 元以來，累積漲跌幅為 -4.87%。"
       ],
       "links": {
         "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=4526&CHT_CAT=DATE",
@@ -2328,14 +2328,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid4526.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 49.05,
-          "high": 52.4,
-          "low": 49.05,
-          "close": 49.35,
-          "volume": 9791
-        },
         {
           "date": "2026-11-09",
           "open": 50.5,
@@ -2486,7 +2478,15 @@
           "high": 44.05,
           "low": 41.25,
           "close": 43.8,
-          "volume": 38608,
+          "volume": 38381
+        },
+        {
+          "date": "2026-12-04",
+          "open": 44.6,
+          "high": 44.7,
+          "low": 42.4,
+          "close": 42.95,
+          "volume": 6365,
           "isAth": false
         }
       ]
@@ -2499,34 +2499,34 @@
       "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
       "industry": "AI / 先進製程供應鏈",
       "theme": "AI 水冷散熱零組件＋自結9月EPS 0.6元",
-      "openPrice": 82.5,
-      "highPrice": 89.9,
-      "lowPrice": 82.1,
-      "price": 89.9,
-      "prevClose": 81.8,
-      "change": 8.1,
-      "changePercent": 9.9,
-      "volume": 6151,
-      "prevVolume": 5847,
+      "openPrice": 91.0,
+      "highPrice": 91.8,
+      "lowPrice": 87.0,
+      "price": 88.5,
+      "prevClose": 89.9,
+      "change": -1.4,
+      "changePercent": -1.56,
+      "volume": 2113,
+      "prevVolume": 6120,
       "turnoverRate": 0.0,
       "turnoverRank": 25,
       "marketTurnoverRank": "週轉率 0.0%",
       "isAth": false,
       "athPrice": 104.5,
-      "athNote": "2026-12-03 收盤 89.9 元（昨收 81.8 元），歷史最高收盤 104.5 元",
+      "athNote": "2026-12-04 收盤 88.5 元（昨收 89.9 元），歷史最高收盤 104.5 元",
       "sepRevYoY": 133.52,
       "scores": {
-        "momentum": 96,
+        "momentum": 78,
         "turnover": 90,
         "trend": 95,
         "volume": 90,
         "fundamental": 92
       },
-      "themeDesc": "濱川（1569）為歷史選股監控標的，2026-12-03 最新收盤價 89.9 元（單日 +8.10 元 / +9.90%），當日成交量 6,151 張（前日 5,847 張）。",
+      "themeDesc": "濱川（1569）為歷史選股監控標的，2026-12-04 最新收盤價 88.5 元（單日 -1.40 元 / -1.56%），當日成交量 2,113 張（前日 6,120 張）。",
       "catalystPoints": [
-        "2026-12-03 開盤 82.5、最高 89.9、最低 82.1、收盤 89.9 元（+9.90%）。",
-        "當日成交量 6,151 張、前日成交量 5,847 張，週轉率 0.0%。",
-        "自入選基準價 94.8 元以來，累積漲跌幅為 -5.17%。"
+        "2026-12-04 開盤 91.0、最高 91.8、最低 87.0、收盤 88.5 元（-1.56%）。",
+        "當日成交量 2,113 張、前日成交量 6,120 張，週轉率 0.0%。",
+        "自入選基準價 94.8 元以來，累積漲跌幅為 -6.65%。"
       ],
       "links": {
         "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=1569&CHT_CAT=DATE",
@@ -2535,14 +2535,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid1569.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 72.5,
-          "high": 83.4,
-          "low": 72.5,
-          "close": 78.6,
-          "volume": 9285
-        },
         {
           "date": "2026-11-09",
           "open": 80.7,
@@ -2693,7 +2685,15 @@
           "high": 89.9,
           "low": 82.1,
           "close": 89.9,
-          "volume": 6151,
+          "volume": 6120
+        },
+        {
+          "date": "2026-12-04",
+          "open": 91.0,
+          "high": 91.8,
+          "low": 87.0,
+          "close": 88.5,
+          "volume": 2113,
           "isAth": false
         }
       ]
@@ -2706,21 +2706,21 @@
       "statusLabel": "前期入選監控 (⚠️ 跌破基準價監控中)",
       "industry": "AI / 先進製程供應鏈",
       "theme": "CCL/PCB 自動化設備＋自結9月EPS 1.47元",
-      "openPrice": 158.0,
-      "highPrice": 170.5,
-      "lowPrice": 158.0,
-      "price": 170.0,
-      "prevClose": 158.0,
-      "change": 12.0,
-      "changePercent": 7.59,
-      "volume": 1599,
-      "prevVolume": 2343,
+      "openPrice": 170.5,
+      "highPrice": 174.0,
+      "lowPrice": 168.5,
+      "price": 171.5,
+      "prevClose": 170.0,
+      "change": 1.5,
+      "changePercent": 0.88,
+      "volume": 983,
+      "prevVolume": 1586,
       "turnoverRate": 0.0,
       "turnoverRank": 25,
       "marketTurnoverRank": "週轉率 0.0%",
       "isAth": false,
       "athPrice": 263.5,
-      "athNote": "2026-12-03 收盤 170.0 元（昨收 158.0 元），歷史最高收盤 263.5 元",
+      "athNote": "2026-12-04 收盤 171.5 元（昨收 170.0 元），歷史最高收盤 263.5 元",
       "sepRevYoY": 212.68,
       "scores": {
         "momentum": 96,
@@ -2729,11 +2729,11 @@
         "volume": 90,
         "fundamental": 92
       },
-      "themeDesc": "陽程（3498）為歷史選股監控標的，2026-12-03 最新收盤價 170.0 元（單日 +12.00 元 / +7.59%），當日成交量 1,599 張（前日 2,343 張）。",
+      "themeDesc": "陽程（3498）為歷史選股監控標的，2026-12-04 最新收盤價 171.5 元（單日 +1.50 元 / +0.88%），當日成交量 983 張（前日 1,586 張）。",
       "catalystPoints": [
-        "2026-12-03 開盤 158.0、最高 170.5、最低 158.0、收盤 170.0 元（+7.59%）。",
-        "當日成交量 1,599 張、前日成交量 2,343 張，週轉率 0.0%。",
-        "自入選基準價 252.0 元以來，累積漲跌幅為 -32.54%。"
+        "2026-12-04 開盤 170.5、最高 174.0、最低 168.5、收盤 171.5 元（+0.88%）。",
+        "當日成交量 983 張、前日成交量 1,586 張，週轉率 0.0%。",
+        "自入選基準價 252.0 元以來，累積漲跌幅為 -31.94%。"
       ],
       "links": {
         "goodinfo": "https://goodinfo.tw/tw/ShowK_Chart.asp?STOCK_ID=3498&CHT_CAT=DATE",
@@ -2742,14 +2742,6 @@
         "tpex": "https://pchome.megatime.com.tw/stock/sid3498.html"
       },
       "history": [
-        {
-          "date": "2026-11-06",
-          "open": 185.5,
-          "high": 201.0,
-          "low": 185.5,
-          "close": 192.5,
-          "volume": 3500
-        },
         {
           "date": "2026-11-09",
           "open": 196.0,
@@ -2900,7 +2892,15 @@
           "high": 170.5,
           "low": 158.0,
           "close": 170.0,
-          "volume": 1599,
+          "volume": 1586
+        },
+        {
+          "date": "2026-12-04",
+          "open": 170.5,
+          "high": 174.0,
+          "low": 168.5,
+          "close": 171.5,
+          "volume": 983,
           "isAth": false
         }
       ]
@@ -2908,424 +2908,424 @@
   ],
   "auditCandidates": [
     {
-      "rank": "#1 (56.06%)",
-      "id": "2471",
-      "name": "資通",
-      "market": "上市",
-      "close": "82.20 (▲+9.89%)",
-      "prev": "74.80",
-      "turnover": "56.06%",
-      "vol": "26,492｜26,442",
-      "c1": true,
-      "c2": true,
-      "c3": true,
-      "reason": "✅ 嚴格 4 項全過！收盤 82.2 元突破歷史前高 (78.2 元)，前日量 26,442 張、當日量 26,492 張"
-    },
-    {
-      "rank": "#2 (46.57%)",
+      "rank": "#1 (62.38%)",
       "id": "2468",
       "name": "華經",
       "market": "上市",
-      "close": "75.70 (▲+9.87%)",
-      "prev": "68.90",
-      "turnover": "46.57%",
-      "vol": "32,580｜32,485",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 75.7 元未突破歷史最高收盤價 (81.6 元)"
-    },
-    {
-      "rank": "#3 (43.25%)",
-      "id": "2355",
-      "name": "敬鵬",
-      "market": "上市",
-      "close": "76.70 (▲+9.89%)",
-      "prev": "69.80",
-      "turnover": "43.25%",
-      "vol": "171,919｜171,414",
+      "close": "83.20 (▲+9.91%)",
+      "prev": "75.70",
+      "turnover": "62.38%",
+      "vol": "43,641｜43,494",
       "c1": true,
       "c2": true,
       "c3": true,
-      "reason": "✅ 嚴格 4 項全過！收盤 76.7 元突破歷史前高 (71.6 元)，前日量 171,414 張、當日量 171,919 張"
+      "reason": "✅ 嚴格 4 項全過！收盤 83.2 元突破歷史前高 (81.6 元)，前日量 43,494 張、當日量 43,641 張"
     },
     {
-      "rank": "#4 (26.72%)",
+      "rank": "#2 (39.2%)",
+      "id": "2471",
+      "name": "資通",
+      "market": "上市",
+      "close": "90.40 (▲+9.98%)",
+      "prev": "82.20",
+      "turnover": "39.20%",
+      "vol": "18,521｜18,459",
+      "c1": true,
+      "c2": true,
+      "c3": true,
+      "reason": "✅ 嚴格 4 項全過！收盤 90.4 元突破歷史前高 (82.2 元)，前日量 18,459 張、當日量 18,521 張"
+    },
+    {
+      "rank": "#3 (22.98%)",
       "id": "4916",
       "name": "事欣科",
       "market": "上市",
-      "close": "112.50 (▲+3.21%)",
-      "prev": "109.00",
-      "turnover": "26.72%",
-      "vol": "33,148｜32,963",
+      "close": "107.00 (▼-4.89%)",
+      "prev": "112.50",
+      "turnover": "22.98%",
+      "vol": "28,517｜28,370",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 112.5 元未突破歷史最高收盤價 (124.5 元)"
+      "reason": "❌ 淘汰：收盤 107.0 元未突破歷史最高收盤價 (124.5 元)"
     },
     {
-      "rank": "#5 (18.14%)",
-      "id": "6672",
-      "name": "騰輝電子-KY",
+      "rank": "#4 (21.19%)",
+      "id": "2355",
+      "name": "敬鵬",
       "market": "上市",
-      "close": "452.50 (▲+6.97%)",
-      "prev": "423.00",
-      "turnover": "18.14%",
-      "vol": "14,932｜14,692",
+      "close": "75.20 (▼-1.96%)",
+      "prev": "76.70",
+      "turnover": "21.19%",
+      "vol": "84,209｜83,810",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 452.5 元未突破歷史最高收盤價 (627.0 元)"
+      "reason": "❌ 淘汰：收盤 75.2 元未突破歷史最高收盤價 (76.7 元)"
     },
     {
-      "rank": "#6 (17.3%)",
-      "id": "2413",
-      "name": "環科",
-      "market": "上市",
-      "close": "60.40 (▲+3.07%)",
-      "prev": "58.60",
-      "turnover": "17.30%",
-      "vol": "22,031｜21,946",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 60.4 元未突破歷史最高收盤價 (62.5 元)"
-    },
-    {
-      "rank": "#7 (16.96%)",
-      "id": "3715",
-      "name": "定穎投控",
-      "market": "上市",
-      "close": "172.00 (▲+6.17%)",
-      "prev": "162.00",
-      "turnover": "16.96%",
-      "vol": "48,094｜47,691",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 172.0 元未突破歷史最高收盤價 (203.5 元)"
-    },
-    {
-      "rank": "#8 (14.5%)",
-      "id": "6213",
-      "name": "聯茂",
-      "market": "上市",
-      "close": "567.00 (▲+9.88%)",
-      "prev": "516.00",
-      "turnover": "14.50%",
-      "vol": "52,741｜52,099",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 567.0 元未突破歷史最高收盤價 (856.0 元)"
-    },
-    {
-      "rank": "#9 (14.17%)",
-      "id": "2485",
-      "name": "兆赫",
-      "market": "上市",
-      "close": "37.15 (▲+2.48%)",
-      "prev": "36.25",
-      "turnover": "14.17%",
-      "vol": "45,017｜44,839",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 37.15 元未突破歷史最高收盤價 (81.5 元)"
-    },
-    {
-      "rank": "#10 (13.02%)",
-      "id": "7765",
-      "name": "中華資安",
-      "market": "上市",
-      "close": "369.00 (▲+9.99%)",
-      "prev": "335.50",
-      "turnover": "13.02%",
-      "vol": "5,296｜5,214",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 369.0 元未突破歷史最高收盤價 (378.0 元)"
-    },
-    {
-      "rank": "#11 (12.86%)",
-      "id": "2465",
-      "name": "麗臺",
-      "market": "上市",
-      "close": "134.00 (▲+9.84%)",
-      "prev": "122.00",
-      "turnover": "12.86%",
-      "vol": "12,081｜12,019",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 134.0 元未突破歷史最高收盤價 (164.0 元)"
-    },
-    {
-      "rank": "#12 (12.57%)",
-      "id": "3026",
-      "name": "禾伸堂",
-      "market": "上市",
-      "close": "459.50 (▲+9.93%)",
-      "prev": "418.00",
-      "turnover": "12.57%",
-      "vol": "20,848｜20,556",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 459.5 元未突破歷史最高收盤價 (1005.0 元)"
-    },
-    {
-      "rank": "#13 (11.15%)",
-      "id": "4526",
-      "name": "東台",
-      "market": "上市",
-      "close": "43.80 (▲+2.70%)",
-      "prev": "42.65",
-      "turnover": "11.15%",
-      "vol": "28,415｜28,321",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 43.8 元未突破歷史最高收盤價 (60.3 元)"
-    },
-    {
-      "rank": "#14 (10.85%)",
-      "id": "2484",
-      "name": "希華",
-      "market": "上市",
-      "close": "63.00 (▲+2.11%)",
-      "prev": "61.70",
-      "turnover": "10.85%",
-      "vol": "17,299｜17,190",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 63.0 元未突破歷史最高收盤價 (96.4 元)"
-    },
-    {
-      "rank": "#15 (10.38%)",
-      "id": "6443",
-      "name": "元晶",
-      "market": "上市",
-      "close": "29.15 (▲+1.04%)",
-      "prev": "28.85",
-      "turnover": "10.38%",
-      "vol": "53,217｜53,054",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 29.15 元未突破歷史最高收盤價 (52.3 元)"
-    },
-    {
-      "rank": "#16 (10.19%)",
-      "id": "2464",
-      "name": "盟立",
-      "market": "上市",
-      "close": "180.00 (▲+5.57%)",
-      "prev": "170.50",
-      "turnover": "10.19%",
-      "vol": "23,354｜23,042",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 180.0 元未突破歷史最高收盤價 (222.0 元)"
-    },
-    {
-      "rank": "#17 (9.82%)",
-      "id": "6152",
-      "name": "百一",
-      "market": "上市",
-      "close": "18.95 (▲+3.84%)",
-      "prev": "18.25",
-      "turnover": "9.82%",
-      "vol": "16,463｜16,419",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 18.95 元未突破歷史最高收盤價 (22.05 元)"
-    },
-    {
-      "rank": "#18 (9.19%)",
-      "id": "1802",
-      "name": "台玻",
-      "market": "上市",
-      "close": "68.70 (▲+3.93%)",
-      "prev": "66.10",
-      "turnover": "9.19%",
-      "vol": "267,227｜266,407",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 68.7 元未突破歷史最高收盤價 (85.1 元)"
-    },
-    {
-      "rank": "#19 (9.16%)",
-      "id": "3167",
-      "name": "大量",
-      "market": "上市",
-      "close": "738.00 (▲+9.99%)",
-      "prev": "671.00",
-      "turnover": "9.16%",
-      "vol": "8,197｜8,018",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 738.0 元未突破歷史最高收盤價 (1085.0 元)"
-    },
-    {
-      "rank": "#20 (9.13%)",
-      "id": "2313",
-      "name": "華通",
-      "market": "上市",
-      "close": "235.50 (▲+4.20%)",
-      "prev": "226.00",
-      "turnover": "9.13%",
-      "vol": "112,637｜111,207",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 235.5 元未突破歷史最高收盤價 (298.5 元)"
-    },
-    {
-      "rank": "#21 (8.3%)",
-      "id": "4720",
-      "name": "德淵",
-      "market": "上市",
-      "close": "24.10 (▲+1.69%)",
-      "prev": "23.70",
-      "turnover": "8.30%",
-      "vol": "9,501｜9,475",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 24.1 元未突破歷史最高收盤價 (34.0 元)"
-    },
-    {
-      "rank": "#22 (8.07%)",
-      "id": "2455",
-      "name": "全新",
-      "market": "上市",
-      "close": "361.00 (▲+7.12%)",
-      "prev": "337.00",
-      "turnover": "8.07%",
-      "vol": "15,083｜14,893",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 361.0 元未突破歷史最高收盤價 (606.0 元)"
-    },
-    {
-      "rank": "#23 (7.63%)",
+      "rank": "#5 (15.6%)",
       "id": "2367",
       "name": "燿華",
       "market": "上市",
-      "close": "46.00 (▲+1.43%)",
-      "prev": "45.35",
-      "turnover": "7.63%",
-      "vol": "53,922｜53,658",
+      "close": "43.80 (▼-4.78%)",
+      "prev": "46.00",
+      "turnover": "15.60%",
+      "vol": "110,145｜109,917",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 46.0 元未突破歷史最高收盤價 (78.2 元)"
+      "reason": "❌ 淘汰：收盤 43.8 元未突破歷史最高收盤價 (78.2 元)"
     },
     {
-      "rank": "#24 (7.62%)",
-      "id": "6456",
-      "name": "GIS-KY",
+      "rank": "#6 (15.2%)",
+      "id": "3605",
+      "name": "宏致",
       "market": "上市",
-      "close": "71.80 (▲+2.57%)",
-      "prev": "70.00",
+      "close": "128.00 (▲+1.99%)",
+      "prev": "125.50",
+      "turnover": "15.20%",
+      "vol": "26,637｜26,533",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 128.0 元未突破歷史最高收盤價 (187.0 元)"
+    },
+    {
+      "rank": "#7 (15.19%)",
+      "id": "4526",
+      "name": "東台",
+      "market": "上市",
+      "close": "42.95 (▼-1.94%)",
+      "prev": "43.80",
+      "turnover": "15.19%",
+      "vol": "38,717｜38,381",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 42.95 元未突破歷史最高收盤價 (60.3 元)"
+    },
+    {
+      "rank": "#8 (13.95%)",
+      "id": "6443",
+      "name": "元晶",
+      "market": "上市",
+      "close": "28.35 (▼-2.74%)",
+      "prev": "29.15",
+      "turnover": "13.95%",
+      "vol": "71,546｜71,459",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 28.35 元未突破歷史最高收盤價 (52.3 元)"
+    },
+    {
+      "rank": "#9 (13.9%)",
+      "id": "2413",
+      "name": "環科",
+      "market": "上市",
+      "close": "58.20 (▼-3.64%)",
+      "prev": "60.40",
+      "turnover": "13.90%",
+      "vol": "17,708｜17,641",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 58.2 元未突破歷史最高收盤價 (62.5 元)"
+    },
+    {
+      "rank": "#10 (13.49%)",
+      "id": "6672",
+      "name": "騰輝電子-KY",
+      "market": "上市",
+      "close": "463.50 (▲+2.43%)",
+      "prev": "452.50",
+      "turnover": "13.49%",
+      "vol": "11,103｜10,899",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 463.5 元未突破歷史最高收盤價 (627.0 元)"
+    },
+    {
+      "rank": "#11 (12.97%)",
+      "id": "3715",
+      "name": "定穎投控",
+      "market": "上市",
+      "close": "169.50 (▼-1.45%)",
+      "prev": "172.00",
+      "turnover": "12.97%",
+      "vol": "36,775｜36,462",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 169.5 元未突破歷史最高收盤價 (203.5 元)"
+    },
+    {
+      "rank": "#12 (9.08%)",
+      "id": "8996",
+      "name": "高力",
+      "market": "上市",
+      "close": "1320.00 (▼-1.49%)",
+      "prev": "1340.00",
+      "turnover": "9.08%",
+      "vol": "8,498｜8,369",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 1320.0 元未突破歷史最高收盤價 (1720.0 元)"
+    },
+    {
+      "rank": "#13 (9.06%)",
+      "id": "2464",
+      "name": "盟立",
+      "market": "上市",
+      "close": "192.50 (▲+6.94%)",
+      "prev": "180.00",
+      "turnover": "9.06%",
+      "vol": "20,773｜20,600",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 192.5 元未突破歷史最高收盤價 (222.0 元)"
+    },
+    {
+      "rank": "#14 (8.83%)",
+      "id": "6152",
+      "name": "百一",
+      "market": "上市",
+      "close": "18.55 (▼-2.11%)",
+      "prev": "18.95",
+      "turnover": "8.83%",
+      "vol": "14,816｜14,779",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 18.55 元未突破歷史最高收盤價 (22.05 元)"
+    },
+    {
+      "rank": "#15 (8.57%)",
+      "id": "1802",
+      "name": "台玻",
+      "market": "上市",
+      "close": "68.80 (▲+0.15%)",
+      "prev": "68.70",
+      "turnover": "8.57%",
+      "vol": "249,170｜248,488",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 68.8 元未突破歷史最高收盤價 (85.1 元)"
+    },
+    {
+      "rank": "#16 (8.34%)",
+      "id": "2465",
+      "name": "麗臺",
+      "market": "上市",
+      "close": "130.00 (▼-2.99%)",
+      "prev": "134.00",
+      "turnover": "8.34%",
+      "vol": "7,839｜7,788",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 130.0 元未突破歷史最高收盤價 (164.0 元)"
+    },
+    {
+      "rank": "#17 (7.62%)",
+      "id": "2485",
+      "name": "兆赫",
+      "market": "上市",
+      "close": "36.45 (▼-1.88%)",
+      "prev": "37.15",
       "turnover": "7.62%",
-      "vol": "25,767｜25,567",
+      "vol": "24,207｜24,137",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 71.8 元未突破歷史最高收盤價 (367.0 元)"
+      "reason": "❌ 淘汰：收盤 36.45 元未突破歷史最高收盤價 (81.5 元)"
     },
     {
-      "rank": "#25 (7.16%)",
-      "id": "8021",
-      "name": "尖點",
-      "market": "上市",
-      "close": "324.50 (▲+10.00%)",
-      "prev": "295.00",
-      "turnover": "7.16%",
-      "vol": "10,831｜10,618",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 324.5 元未突破歷史最高收盤價 (581.0 元)"
-    },
-    {
-      "rank": "#26 (7.13%)",
+      "rank": "#18 (7.52%)",
       "id": "6108",
       "name": "競國",
       "market": "上市",
-      "close": "38.85 (▲+9.90%)",
-      "prev": "35.35",
-      "turnover": "7.13%",
-      "vol": "7,715｜7,692",
+      "close": "39.35 (▲+1.29%)",
+      "prev": "38.85",
+      "turnover": "7.52%",
+      "vol": "8,128｜8,090",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 38.85 元未突破歷史最高收盤價 (42.5 元)"
+      "reason": "❌ 淘汰：收盤 39.35 元未突破歷史最高收盤價 (42.5 元)"
     },
     {
-      "rank": "#27 (6.96%)",
-      "id": "6285",
-      "name": "啟碁",
-      "market": "上市",
-      "close": "220.50 (▲+5.76%)",
-      "prev": "208.50",
-      "turnover": "6.96%",
-      "vol": "33,637｜33,361",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 220.5 元未突破歷史最高收盤價 (319.0 元)"
-    },
-    {
-      "rank": "#28 (6.9%)",
-      "id": "6426",
-      "name": "統新",
-      "market": "上市",
-      "close": "285.00 (▲+5.56%)",
-      "prev": "270.00",
-      "turnover": "6.90%",
-      "vol": "2,655｜2,617",
-      "c1": true,
-      "c2": false,
-      "c3": false,
-      "reason": "❌ 淘汰：未創歷史新高 (歷史高點 391.5 元)，且前日量 2,617 張未達 5,000 張門檻"
-    },
-    {
-      "rank": "#29 (6.72%)",
-      "id": "6834",
-      "name": "天二科技",
-      "market": "上市",
-      "close": "104.50 (▲+9.88%)",
-      "prev": "95.10",
-      "turnover": "6.72%",
-      "vol": "6,617｜6,537",
-      "c1": true,
-      "c2": false,
-      "c3": true,
-      "reason": "❌ 淘汰：收盤 104.5 元未突破歷史最高收盤價 (162.5 元)"
-    },
-    {
-      "rank": "#30 (6.69%)",
+      "rank": "#19 (7.14%)",
       "id": "2453",
       "name": "凌群",
       "market": "上市",
-      "close": "65.70 (▲+5.12%)",
-      "prev": "62.50",
-      "turnover": "6.69%",
-      "vol": "6,686｜6,657",
+      "close": "66.50 (▲+1.22%)",
+      "prev": "65.70",
+      "turnover": "7.14%",
+      "vol": "7,143｜7,112",
       "c1": true,
       "c2": false,
       "c3": true,
-      "reason": "❌ 淘汰：收盤 65.7 元未突破歷史最高收盤價 (79.0 元)"
+      "reason": "❌ 淘汰：收盤 66.5 元未突破歷史最高收盤價 (79.0 元)"
+    },
+    {
+      "rank": "#20 (7.08%)",
+      "id": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "close": "405.50 (▲+9.89%)",
+      "prev": "369.00",
+      "turnover": "7.08%",
+      "vol": "2,881｜2,821",
+      "c1": true,
+      "c2": true,
+      "c3": false,
+      "reason": "❌ 淘汰：收盤雖創高，但前日成交量 (2,821 張) 未達 5,000 張門檻"
+    },
+    {
+      "rank": "#21 (7.04%)",
+      "id": "6112",
+      "name": "邁達特",
+      "market": "上市",
+      "close": "56.80 (▲+9.86%)",
+      "prev": "51.70",
+      "turnover": "7.04%",
+      "vol": "13,260｜13,209",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 56.8 元未突破歷史最高收盤價 (79.7 元)"
+    },
+    {
+      "rank": "#22 (6.84%)",
+      "id": "2313",
+      "name": "華通",
+      "market": "上市",
+      "close": "227.50 (▼-3.40%)",
+      "prev": "235.50",
+      "turnover": "6.84%",
+      "vol": "84,403｜83,697",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 227.5 元未突破歷史最高收盤價 (298.5 元)"
+    },
+    {
+      "rank": "#23 (6.67%)",
+      "id": "6213",
+      "name": "聯茂",
+      "market": "上市",
+      "close": "623.00 (▲+9.88%)",
+      "prev": "567.00",
+      "turnover": "6.67%",
+      "vol": "24,243｜23,912",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 623.0 元未突破歷史最高收盤價 (856.0 元)"
+    },
+    {
+      "rank": "#24 (6.5%)",
+      "id": "3701",
+      "name": "大眾控",
+      "market": "上市",
+      "close": "64.20 (▼-3.89%)",
+      "prev": "66.80",
+      "turnover": "6.50%",
+      "vol": "15,380｜15,300",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 64.2 元未突破歷史最高收盤價 (91.7 元)"
+    },
+    {
+      "rank": "#25 (6.43%)",
+      "id": "2484",
+      "name": "希華",
+      "market": "上市",
+      "close": "63.50 (▲+0.79%)",
+      "prev": "63.00",
+      "turnover": "6.43%",
+      "vol": "10,250｜10,207",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 63.5 元未突破歷史最高收盤價 (96.4 元)"
+    },
+    {
+      "rank": "#26 (6.31%)",
+      "id": "6416",
+      "name": "瑞祺電通",
+      "market": "上市",
+      "close": "134.00 (▲+9.84%)",
+      "prev": "122.00",
+      "turnover": "6.31%",
+      "vol": "4,628｜4,599",
+      "c1": true,
+      "c2": false,
+      "c3": false,
+      "reason": "❌ 淘汰：未創歷史新高 (歷史高點 185.0 元)，且前日量 4,599 張未達 5,000 張門檻"
+    },
+    {
+      "rank": "#27 (6.08%)",
+      "id": "3189",
+      "name": "景碩",
+      "market": "上市",
+      "close": "616.00 (▼-0.65%)",
+      "prev": "620.00",
+      "turnover": "6.08%",
+      "vol": "32,056｜31,426",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 616.0 元未突破歷史最高收盤價 (1100.0 元)"
+    },
+    {
+      "rank": "#28 (5.93%)",
+      "id": "3167",
+      "name": "大量",
+      "market": "上市",
+      "close": "739.00 (▲+0.14%)",
+      "prev": "738.00",
+      "turnover": "5.93%",
+      "vol": "5,304｜5,166",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 739.0 元未突破歷史最高收盤價 (1085.0 元)"
+    },
+    {
+      "rank": "#29 (5.52%)",
+      "id": "6456",
+      "name": "GIS-KY",
+      "market": "上市",
+      "close": "71.00 (▼-1.11%)",
+      "prev": "71.80",
+      "turnover": "5.52%",
+      "vol": "18,638｜18,557",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 71.0 元未突破歷史最高收盤價 (367.0 元)"
+    },
+    {
+      "rank": "#30 (5.4%)",
+      "id": "3518",
+      "name": "柏騰",
+      "market": "上市",
+      "close": "34.40 (▼-4.44%)",
+      "prev": "36.00",
+      "turnover": "5.40%",
+      "vol": "5,527｜5,515",
+      "c1": true,
+      "c2": false,
+      "c3": true,
+      "reason": "❌ 淘汰：收盤 34.4 元未突破歷史最高收盤價 (50.3 元)"
     }
   ],
   "historyLogs": [
@@ -3337,11 +3337,11 @@
       "market": "上市",
       "theme": "電子零組件業強勢股｜最新單月營收年增 +33.0%",
       "entryPrice": 69.8,
-      "prevPrice": 69.8,
-      "currentPrice": 76.7,
-      "todayChange": 6.9,
-      "todayChangePct": 9.89,
-      "status": "🚀 今日新入選創歷史新高",
+      "prevPrice": 76.7,
+      "currentPrice": 75.2,
+      "todayChange": -1.5,
+      "todayChangePct": -1.96,
+      "status": "🛡️ 守穩基準價之上",
       "dailyLog": [
         {
           "day": "前日(基準)",
@@ -3352,6 +3352,11 @@
           "day": "12/03(創高)",
           "price": 76.7,
           "changePct": 9.89
+        },
+        {
+          "day": "12/04",
+          "price": 75.2,
+          "changePct": -1.96
         }
       ]
     },
@@ -3363,17 +3368,12 @@
       "market": "上市",
       "theme": "其他強勢股｜最新單月營收年增 +53.9%",
       "entryPrice": 56.6,
-      "prevPrice": 58.6,
-      "currentPrice": 61.5,
-      "todayChange": 2.9,
-      "todayChangePct": 4.95,
-      "status": "🚀 續創歷史新高",
+      "prevPrice": 61.5,
+      "currentPrice": 61.3,
+      "todayChange": -0.2,
+      "todayChangePct": -0.33,
+      "status": "🛡️ 守穩基準價之上",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 52.5,
-          "changePct": -2.78
-        },
         {
           "day": "11/26",
           "price": 54.9,
@@ -3398,6 +3398,11 @@
           "day": "12/03",
           "price": 61.5,
           "changePct": 4.95
+        },
+        {
+          "day": "12/04",
+          "price": 61.3,
+          "changePct": -0.33
         }
       ]
     },
@@ -3409,17 +3414,12 @@
       "market": "上市",
       "theme": "資訊服務業強勢股｜最新單月營收年增 +20.0%",
       "entryPrice": 74.2,
-      "prevPrice": 68.9,
-      "currentPrice": 75.7,
-      "todayChange": 6.8,
-      "todayChangePct": 9.87,
-      "status": "🛡️ 守穩基準價之上",
+      "prevPrice": 75.7,
+      "currentPrice": 83.2,
+      "todayChange": 7.5,
+      "todayChangePct": 9.91,
+      "status": "🚀 續創歷史新高",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 62.8,
-          "changePct": -5.42
-        },
         {
           "day": "11/26",
           "price": 61.9,
@@ -3444,6 +3444,11 @@
           "day": "12/03",
           "price": 75.7,
           "changePct": 9.87
+        },
+        {
+          "day": "12/04",
+          "price": 83.2,
+          "changePct": 9.91
         }
       ]
     },
@@ -3455,17 +3460,12 @@
       "market": "上市",
       "theme": "電子零組件業強勢股｜最新單月營收年增 +86.7%",
       "entryPrice": 39.3,
-      "prevPrice": 35.35,
-      "currentPrice": 38.85,
-      "todayChange": 3.5,
-      "todayChangePct": 9.9,
-      "status": "⚠️ 跌破基準價監控中",
+      "prevPrice": 38.85,
+      "currentPrice": 39.35,
+      "todayChange": 0.5,
+      "todayChangePct": 1.29,
+      "status": "🛡️ 守穩基準價之上",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 31.45,
-          "changePct": -7.91
-        },
         {
           "day": "11/26",
           "price": 32.9,
@@ -3490,6 +3490,11 @@
           "day": "12/03",
           "price": 38.85,
           "changePct": 9.9
+        },
+        {
+          "day": "12/04",
+          "price": 39.35,
+          "changePct": 1.29
         }
       ]
     },
@@ -3501,17 +3506,12 @@
       "market": "上市",
       "theme": "資訊服務業強勢股｜最新單月營收年增 +5.3%",
       "entryPrice": 64.7,
-      "prevPrice": 74.8,
-      "currentPrice": 82.2,
-      "todayChange": 7.4,
-      "todayChangePct": 9.89,
+      "prevPrice": 82.2,
+      "currentPrice": 90.4,
+      "todayChange": 8.2,
+      "todayChangePct": 9.98,
       "status": "🚀 續創歷史新高",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 66.6,
-          "changePct": 9.9
-        },
         {
           "day": "11/26",
           "price": 66.1,
@@ -3536,6 +3536,11 @@
           "day": "12/03",
           "price": 82.2,
           "changePct": 9.89
+        },
+        {
+          "day": "12/04",
+          "price": 90.4,
+          "changePct": 9.98
         }
       ]
     },
@@ -3547,17 +3552,12 @@
       "market": "上市",
       "theme": "玻璃陶瓷強勢股｜最新單月營收年增 +34.1%",
       "entryPrice": 69.8,
-      "prevPrice": 66.1,
-      "currentPrice": 68.7,
-      "todayChange": 2.6,
-      "todayChangePct": 3.93,
+      "prevPrice": 68.7,
+      "currentPrice": 68.8,
+      "todayChange": 0.1,
+      "todayChangePct": 0.15,
       "status": "⚠️ 跌破基準價監控中",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 59.9,
-          "changePct": -6.26
-        },
         {
           "day": "11/26",
           "price": 59.7,
@@ -3582,6 +3582,11 @@
           "day": "12/03",
           "price": 68.7,
           "changePct": 3.93
+        },
+        {
+          "day": "12/04",
+          "price": 68.8,
+          "changePct": 0.15
         }
       ]
     },
@@ -3593,17 +3598,12 @@
       "market": "上市",
       "theme": "鋼鐵工業強勢股｜最新單月營收年增 -7.5%",
       "entryPrice": 67.5,
-      "prevPrice": 66.9,
-      "currentPrice": 68.2,
-      "todayChange": 1.3,
-      "todayChangePct": 1.94,
-      "status": "🛡️ 守穩基準價之上",
+      "prevPrice": 68.2,
+      "currentPrice": 66.8,
+      "todayChange": -1.4,
+      "todayChangePct": -2.05,
+      "status": "⚠️ 跌破基準價監控中",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 69.0,
-          "changePct": 1.77
-        },
         {
           "day": "11/26",
           "price": 69.8,
@@ -3628,6 +3628,11 @@
           "day": "12/03",
           "price": 68.2,
           "changePct": 1.94
+        },
+        {
+          "day": "12/04",
+          "price": 66.8,
+          "changePct": -2.05
         }
       ]
     },
@@ -3641,15 +3646,10 @@
       "entryPrice": 153.0,
       "day1Price": 158.5,
       "currentPrice": 175.5,
-      "todayChange": 0.5,
-      "todayChangePct": 0.29,
-      "status": "🚀 續創歷史新高",
+      "todayChange": 0.0,
+      "todayChangePct": 0.0,
+      "status": "🛡️ 守穩基準價之上",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 172.5,
-          "changePct": -0.29
-        },
         {
           "day": "11/26",
           "price": 173.0,
@@ -3674,9 +3674,14 @@
           "day": "12/03",
           "price": 175.5,
           "changePct": 0.29
+        },
+        {
+          "day": "12/04",
+          "price": 175.5,
+          "changePct": 0.0
         }
       ],
-      "prevPrice": 175.0
+      "prevPrice": 175.5
     },
     {
       "id": "hist_4526",
@@ -3687,16 +3692,11 @@
       "theme": "AI PCB 鑽孔機長單至2027＋先進封裝設備",
       "entryPrice": 45.15,
       "day1Price": 52.8,
-      "currentPrice": 43.8,
-      "todayChange": 1.15,
-      "todayChangePct": 2.7,
+      "currentPrice": 42.95,
+      "todayChange": -0.85,
+      "todayChangePct": -1.94,
       "status": "⚠️ 跌破基準價監控中",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 33.35,
-          "changePct": -9.99
-        },
         {
           "day": "11/26",
           "price": 33.0,
@@ -3721,9 +3721,14 @@
           "day": "12/03",
           "price": 43.8,
           "changePct": 2.7
+        },
+        {
+          "day": "12/04",
+          "price": 42.95,
+          "changePct": -1.94
         }
       ],
-      "prevPrice": 42.65
+      "prevPrice": 43.8
     },
     {
       "id": "hist_1569",
@@ -3734,16 +3739,11 @@
       "theme": "AI 水冷散熱零組件＋自結9月EPS 0.6元",
       "entryPrice": 94.8,
       "day1Price": 92.3,
-      "currentPrice": 89.9,
-      "todayChange": 8.1,
-      "todayChangePct": 9.9,
+      "currentPrice": 88.5,
+      "todayChange": -1.4,
+      "todayChangePct": -1.56,
       "status": "⚠️ 跌破基準價監控中",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 72.3,
-          "changePct": 0.0
-        },
         {
           "day": "11/26",
           "price": 75.5,
@@ -3768,9 +3768,14 @@
           "day": "12/03",
           "price": 89.9,
           "changePct": 9.9
+        },
+        {
+          "day": "12/04",
+          "price": 88.5,
+          "changePct": -1.56
         }
       ],
-      "prevPrice": 81.8
+      "prevPrice": 89.9
     },
     {
       "id": "hist_3498",
@@ -3781,16 +3786,11 @@
       "theme": "CCL/PCB 自動化設備＋自結9月EPS 1.47元",
       "entryPrice": 252.0,
       "day1Price": 256.0,
-      "currentPrice": 170.0,
-      "todayChange": 12.0,
-      "todayChangePct": 7.59,
+      "currentPrice": 171.5,
+      "todayChange": 1.5,
+      "todayChangePct": 0.88,
       "status": "⚠️ 跌破基準價監控中",
       "dailyLog": [
-        {
-          "day": "11/25",
-          "price": 129.0,
-          "changePct": -9.79
-        },
         {
           "day": "11/26",
           "price": 141.5,
@@ -3815,9 +3815,14 @@
           "day": "12/03",
           "price": 170.0,
           "changePct": 7.59
+        },
+        {
+          "day": "12/04",
+          "price": 171.5,
+          "changePct": 0.88
         }
       ],
-      "prevPrice": 158.0
+      "prevPrice": 170.0
     }
   ]
 }
