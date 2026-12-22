@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22 15:30:01",
+  "updatedAt": "2026-12-22 23:16:03",
   "tradingDate": "2026-12-22",
   "tradingDateFormatted": "2026/12/22",
-  "totalScanned": 1099,
+  "totalScanned": 1957,
   "top30CutoffTurnover": 5.55,
   "strictPassCount": 4,
   "trackedCount": 14,
@@ -2922,13 +2922,13 @@
       "changePercent": 0.0,
       "volume": 9045,
       "prevVolume": 9442,
-      "turnoverRate": 15.07,
+      "turnoverRate": 0.0,
       "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 15.07%",
+      "marketTurnoverRank": "週轉率 0.0%",
       "isAth": false,
       "athPrice": 187.0,
       "athNote": "2026-12-22 收盤 187.0 元（昨收 187.0 元），歷史最高收盤 187.0 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 117.19,
       "scores": {
         "momentum": 78,
         "turnover": 90,
@@ -2939,7 +2939,7 @@
       "themeDesc": "天品（6199）為歷史選股監控標的，2026-12-22 最新收盤價 187.0 元（單日 +0.00 元 / +0.00%），當日成交量 9,045 張（前日 9,442 張）。",
       "catalystPoints": [
         "2026-12-22 開盤 188.5、最高 188.5、最低 187.0、收盤 187.0 元（+0.00%）。",
-        "當日成交量 9,045 張、前日成交量 9,442 張，週轉率 15.07%。",
+        "當日成交量 9,045 張、前日成交量 9,442 張，週轉率 0.0%。",
         "自入選基準價 153.0 元以來，累積漲跌幅為 +22.22%。"
       ],
       "links": {
@@ -3336,13 +3336,13 @@
       "changePercent": -2.18,
       "volume": 1428,
       "prevVolume": 2295,
-      "turnoverRate": 2.38,
+      "turnoverRate": 0.0,
       "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 2.38%",
+      "marketTurnoverRank": "週轉率 0.0%",
       "isAth": false,
       "athPrice": 104.5,
       "athNote": "2026-12-22 收盤 62.7 元（昨收 64.1 元），歷史最高收盤 104.5 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 79.55,
       "scores": {
         "momentum": 78,
         "turnover": 90,
@@ -3353,7 +3353,7 @@
       "themeDesc": "濱川（1569）為歷史選股監控標的，2026-12-22 最新收盤價 62.7 元（單日 -1.40 元 / -2.18%），當日成交量 1,428 張（前日 2,295 張）。",
       "catalystPoints": [
         "2026-12-22 開盤 63.7、最高 65.2、最低 62.0、收盤 62.7 元（-2.18%）。",
-        "當日成交量 1,428 張、前日成交量 2,295 張，週轉率 2.38%。",
+        "當日成交量 1,428 張、前日成交量 2,295 張，週轉率 0.0%。",
         "自入選基準價 94.8 元以來，累積漲跌幅為 -33.86%。"
       ],
       "links": {
@@ -3543,13 +3543,13 @@
       "changePercent": -1.9,
       "volume": 1293,
       "prevVolume": 1466,
-      "turnoverRate": 2.15,
+      "turnoverRate": 0.0,
       "turnoverRank": 25,
-      "marketTurnoverRank": "週轉率 2.15%",
+      "marketTurnoverRank": "週轉率 0.0%",
       "isAth": false,
       "athPrice": 263.5,
       "athNote": "2026-12-22 收盤 154.5 元（昨收 157.5 元），歷史最高收盤 263.5 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 331.38,
       "scores": {
         "momentum": 78,
         "turnover": 90,
@@ -3560,7 +3560,7 @@
       "themeDesc": "陽程（3498）為歷史選股監控標的，2026-12-22 最新收盤價 154.5 元（單日 -3.00 元 / -1.90%），當日成交量 1,293 張（前日 1,466 張）。",
       "catalystPoints": [
         "2026-12-22 開盤 157.5、最高 163.0、最低 153.5、收盤 154.5 元（-1.90%）。",
-        "當日成交量 1,293 張、前日成交量 1,466 張，週轉率 2.15%。",
+        "當日成交量 1,293 張、前日成交量 1,466 張，週轉率 0.0%。",
         "自入選基準價 252.0 元以來，累積漲跌幅為 -38.69%。"
       ],
       "links": {
