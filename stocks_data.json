@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 15:51:40",
+  "updatedAt": "2026-12-30 23:33:18",
   "tradingDate": "2026-12-30",
   "tradingDateFormatted": "2026/12/30",
   "totalScanned": 1095,
@@ -2514,7 +2514,7 @@
       "isAth": false,
       "athPrice": 191.0,
       "athNote": "2026-12-30 收盤 191.0 元（昨收 191.0 元），歷史最高收盤 191.0 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 117.19,
       "scores": {
         "momentum": 78,
         "turnover": 90,
@@ -2928,7 +2928,7 @@
       "isAth": false,
       "athPrice": 104.5,
       "athNote": "2026-12-30 收盤 62.1 元（昨收 65.5 元），歷史最高收盤 104.5 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 79.55,
       "scores": {
         "momentum": 78,
         "turnover": 90,
@@ -3135,7 +3135,7 @@
       "isAth": false,
       "athPrice": 263.5,
       "athNote": "2026-12-30 收盤 146.5 元（昨收 145.5 元），歷史最高收盤 263.5 元",
-      "sepRevYoY": 80.0,
+      "sepRevYoY": 331.38,
       "scores": {
         "momentum": 96,
         "turnover": 90,
